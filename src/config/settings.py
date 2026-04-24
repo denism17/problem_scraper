@@ -1,16 +1,25 @@
 """
 settings.py — Single source of truth for all project configuration.
 
-Centralizes the target app ID, per-star review counts, language,
+Centralizes target apps, per-star review counts, language,
 country, sort order, LLM settings, and dashboard config so no
 magic values are scattered across files.
+
+V2: APP_ID → TARGET_APPS (list) for Competitor Clash Mode.
 """
 
 from google_play_scraper import Sort
 
 
-# ── Target application ──────────────────────────────────────────────
-APP_ID: str = "com.evernote"
+# ── Target applications (V2: multi-app support) ────────────────────
+# Each entry: {"id": package_name, "label": human-readable name}
+TARGET_APPS: list[dict[str, str]] = [
+    {"id": "com.evernote", "label": "Evernote"},
+    # {"id": "notion.id",  "label": "Notion"},    # ← uncomment to add
+]
+
+# Legacy alias — kept for backward compatibility with scraper modules
+APP_ID: str = TARGET_APPS[0]["id"]
 
 # ── Review quotas per star rating ────────────────────────────────────
 # Keys   = star rating (1-5)
@@ -59,4 +68,3 @@ TAXONOMY: list[str] = [
 
 # ── Batch processing ────────────────────────────────────────────────
 BATCH_SIZE: int = 25   # Reviews per LLM call (fits context window)
-

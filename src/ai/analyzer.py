@@ -1,8 +1,11 @@
 """
 analyzer.py — Orchestrates the LLM analysis pipeline.
 
+V2: Carries ``at`` and ``score`` from raw reviews through to the
+classified output so the dashboard can render timeline charts.
+
 Wires together: load reviews → batch → prompt → LLM call → parse →
-merge → save.  Each step delegates to a single-purpose module.
+enrich with metadata → merge → save.
 """
 
 import json
@@ -73,13 +76,42 @@ def _call_llm(client: OpenAI, system_prompt: str, user_prompt: str) -> str:
         raise RuntimeError(f"LLM request failed: {exc}") from exc
 
 
+def _enrich_with_metadata(
+    classified: list[dict], batch: list[dict],
+) -> list[dict]:
+    """Merge raw review metadata (at, score) into classified entries.
+
+    The LLM returns N entries for N reviews in the batch (positional).
+    If counts mismatch, metadata is attached to as many as possible.
+
+    Args:
+        classified: LLM-classified entries for this batch.
+        batch:      Original raw review dicts (with ``at``, ``score``).
+
+    Returns:
+        Classified entries enriched with ``at`` and ``score`` fields.
+    """
+    enriched = []
+    for i, entry in enumerate(classified):
+        if i < len(batch):
+            entry["at"] = batch[i].get("at")
+            entry["score"] = batch[i].get("score")
+            # Carry app tags if present (Competitor Clash Mode)
+            if "app_id" in batch[i]:
+                entry["app_id"] = batch[i]["app_id"]
+            if "app_label" in batch[i]:
+                entry["app_label"] = batch[i]["app_label"]
+        enriched.append(entry)
+    return enriched
+
+
 def run_analysis() -> list[dict]:
     """Execute the full LLM analysis pipeline.
 
     Steps:
         1. Load raw reviews from ``data/raw/``.
         2. Split into batches.
-        3. For each batch: build prompt → call LLM → parse response.
+        3. For each batch: build prompt → call LLM → parse → enrich.
         4. Merge all results and save to ``data/processed/``.
 
     Returns:
@@ -110,7 +142,11 @@ def run_analysis() -> list[dict]:
         try:
             raw_response = _call_llm(client, system_prompt, user_prompt)
             parsed = parse_llm_response(raw_response)
-            all_results.extend(parsed)
+
+            # V2: Enrich with at/score/app metadata
+            enriched = _enrich_with_metadata(parsed, batch)
+            all_results.extend(enriched)
+
             logger.info(
                 "Batch %d → %d classified entries.", idx, len(parsed),
             )

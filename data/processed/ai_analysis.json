@@ -1,2036 +1,2802 @@
 [
   {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$194/yr",
+    "quote": "charges jumping to $194 for the year",
+    "at": "2026-04-22T21:45:18",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
     "price_mentioned": "None",
-    "quote": "I'm going to sign in to anything for notes."
+    "quote": "you can only use it on one device & only make & save 10 notes total",
+    "at": "2026-04-22T18:18:35",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$120/yr",
+    "quote": "NOW THEY CHARGE you a crazy high price, $120/yr",
+    "at": "2026-04-22T06:59:20",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "None",
+    "quote": "This app used to be good until everything was placed behind a paywall.",
+    "at": "2026-04-21T21:34:05",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "stupidly laggy after update. Forces you to use latest lousy bloated version",
+    "at": "2026-04-21T15:40:26",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$5/mo",
+    "quote": "the $5 jump in subscription price is insane!",
+    "at": "2026-04-21T08:54:43",
+    "score": 1
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "I'm going to sign in to anything for notes.",
+    "at": "2026-04-21T08:07:24",
+    "score": 1
   },
   {
     "category": "Performance & Reliability",
-    "specific_issue": "App stopped working with Android 11 device",
+    "specific_issue": "App Crash",
     "price_mentioned": "None",
-    "quote": "stopped working with my Android 11 Boox Onyx C..."
+    "quote": "crashes every time I open it",
+    "at": "2026-04-21T01:41:54",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Hidden Fees",
+    "price_mentioned": "$300",
+    "quote": "Why do you have to pay over $300 just to afford a service that's supposed to help manage ADHD?",
+    "at": "2026-04-20T23:21:49",
+    "score": 1
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "don't install this app this is time wasting this is most worst app I see",
+    "at": "2026-04-20T09:16:24",
+    "score": 1
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "Buggiest app imaginable. Completely unresponsive when trying to navigate.",
+    "at": "2026-04-20T04:27:08",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$194/yr",
+    "quote": "charges jumping to $194 for the year",
+    "at": "2026-04-19T17:35:50",
+    "score": 1
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "what a shame, could you not manage a good app? such a low level!",
+    "at": "2026-04-19T16:22:55",
+    "score": 1
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Paywall barrier, difficult to cancel payments",
+    "specific_issue": "UI Clutter",
     "price_mentioned": "None",
-    "quote": "Thank u for pay wall barrier i recently started to study for a new course after years and tried to use evernote but after downloading it hit the pay wall and no other option"
+    "quote": "stupidly laggy after update. Forces you to use latest lousy bloated version as any rollback to old app version will be invalid",
+    "at": "2026-04-19T12:27:22",
+    "score": 1
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Billing is not user friendly, difficult to cancel payments",
-    "price_mentioned": "None",
-    "quote": "Billing is not user friendly, difficult to cancel payments"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Prices are too high",
+    "specific_issue": "Price Hike",
     "price_mentioned": "$120/yr",
-    "quote": "DO NOT USE THIS APP! USE GOOGLE KEEP instead Or UpNote, where you can transfer in all of your evernotes. Evernote WAS wonderful and FREE to make many notes and notebooks."
+    "quote": "NOW THEY CHARGE you a crazy high price, $120/yr",
+    "at": "2026-04-19T06:24:00",
+    "score": 1
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "company found the best way to kill a highly productive app into a garbage",
+    "at": "2026-04-18T20:10:39",
+    "score": 1
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Prices are too high",
-    "price_mentioned": "$5 jump in subscription price is insane!",
-    "quote": "way too expensive! I love this app and will continue using it but the $5 jump in subscription price is insane!"
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$194/yr",
+    "quote": "charges jumping to $194 for the year",
+    "at": "2026-04-18T16:31:52",
+    "score": 1
   },
   {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "App is laggy after update, forces latest version",
+    "category": "Noise",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
-    "quote": "stupidly laggy after update. Forces you to use latest lousy bloated version as any rollback to old app version will be invalid"
+    "quote": "Money grab at its best. 0 stars.",
+    "at": "2026-04-18T12:27:27",
+    "score": 1
   },
   {
-    "category": "Missing Features",
-    "specific_issue": "Free version is too limited",
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$120/yr",
+    "quote": "NOW THEY CHARGE you a crazy high price, $120/yr",
+    "at": "2026-04-17T18:36:28",
+    "score": 3
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
-    "quote": "LOWER THE PRICES!!!!!!!"
+    "quote": "Uncontrollable greed destroyed yet another good thing.",
+    "at": "2026-04-17T15:26:05",
+    "score": 2
   },
   {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "App is full of ads, AI slop",
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$120/yr",
+    "quote": "NOW THEY CHARGE you a crazy high price, $120/yr",
+    "at": "2026-04-17T06:15:31",
+    "score": 1
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
-    "quote": "This app used to be good until everything was placed behind a paywall. Not only that, but the app is now full of nothing but AI slop and it's annoying seeing thousands of ads pop up every second."
+    "quote": "absolutely bull now. what a shame.",
+    "at": "2026-04-16T19:24:00",
+    "score": 3
   },
   {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Cannot transfer notes to another app",
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "Buggiest app imaginable. Completely unresponsive when trying to navigate.",
+    "at": "2026-04-16T18:23:52",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$120/yr",
+    "quote": "NOW THEY CHARGE you a crazy high price, $120/yr",
+    "at": "2026-04-16T15:20:10",
+    "score": 1
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "Used to be great. Evernote was purchased by someone else, and now both the service, and the app, suck...for double the price of what it used to be!",
+    "at": "2026-04-16T04:24:52",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$120/yr",
+    "quote": "NOW THEY CHARGE you a crazy high price, $120/yr"
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
     "quote": "DO NOT USE THIS APP! USE GOOGLE KEEP instead Or UpNote, where you can transfer in all of your evernotes."
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Charges are too high",
-    "price_mentioned": "$194 for the year is ridiculous!",
-    "quote": "Canceled my membership today after using Evernote for about 8 yrs. Will not be renewing this year due to charges jumping to $194 for the year."
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$5/mo",
+    "quote": "the $5 jump in subscription price is insane!"
   },
   {
     "category": "Noise",
-    "specific_issue": "Incoherent review",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
-    "quote": "absolutely bull now. what a shame."
+    "quote": "Evernote probably got bought out by a private equity company guys. That's why it sucks now, they're intentionally trying to run it into the ground to make as much money as possible before they destroy the company"
   },
   {
     "category": "Performance & Reliability",
-    "specific_issue": "App is buggiest imaginable, unresponsive",
+    "specific_issue": "App Crash",
     "price_mentioned": "None",
     "quote": "Buggiest app imaginable. Completely unresponsive when trying to navigate."
   },
   {
-    "category": "Performance & Reliability",
-    "specific_issue": "Evernote Web clipper hangs frequently",
-    "price_mentioned": "None",
-    "quote": "Evernote Web clipper for Android hangs frequently and all you get is the spinning circle."
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "Overly complicated interface, no better features",
-    "price_mentioned": "None",
-    "quote": "Used to be great. Evernote was purchased by someone else, and now both the service, and the app, suck...for double the price of what it used to be!"
-  },
-  {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Prices are too high",
+    "specific_issue": "Price Hike",
     "price_mentioned": "$120/yr",
-    "quote": "Evernote WAS wonderful and FREE to make many notes and notebooks. NOW THEY CHARGE you a crazy high price, $120/yr, to have any decent functionality out of the app,"
+    "quote": "NOW THEY CHARGE you a crazy high price, $120/yr"
   },
   {
     "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "what a shame, could you not manage a good app? such a low level!"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "just useless"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Charges are too high",
-    "price_mentioned": "$194 for the year is ridiculous!",
-    "quote": "Canceled my membership today after using Evernote for about 8 yrs. Will not be renewing this year due to charges jumping to $194 for the year."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "Money grab at its best. 0 stars."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Charges are too high",
-    "price_mentioned": "$120/yr",
-    "quote": "Evernote WAS wonderful and FREE to make many notes and notebooks. NOW THEY CHARGE you a crazy high price, $120/yr, to have any decent functionality out of the app,"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "uncontrollable greed destroyed yet another good thing."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "App is laggy on mobile",
-    "price_mentioned": "None",
-    "quote": "Worst app now with so much lag on the mobile."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Prices are too high",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
     "quote": "too expensive for note taking"
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "crippling free features for subscriptions",
-    "price_mentioned": "$100/year",
-    "quote": "their greed ruined it by crippling, limiting, and removing once free features"
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$100/yr",
+    "quote": "crippling, limiting, and removing once free features in an effort to push users to increasingly expensive subscriptions",
+    "at": "2026-04-16T04:21:32",
+    "score": 1
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "pushes subscription aggressively",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "they realllyy push the subscription"
+    "quote": "started playing ads every time I went to access a note",
+    "at": "2026-04-15T17:09:14",
+    "score": 1
   },
   {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "self-congratulatory updates delay access to notes",
-    "price_mentioned": "None",
-    "quote": "Absolute clown marketing, at the cost of a good user experience"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "most notes disappeared due to changes",
-    "price_mentioned": "None",
-    "quote": "the free version being gone, most of my notes disappearing due to this"
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Hidden Fees",
+    "price_mentioned": "$25/mo",
+    "quote": "Locked out of my old 'free' TEXT notes unless I pay $25/month",
+    "at": "2026-04-15T10:54:26",
+    "score": 1
   },
   {
     "category": "Performance & Reliability",
-    "specific_issue": "crashes nearly every time it opens",
-    "price_mentioned": "$25/month",
-    "quote": "Locked out of my old \"free\" TEXT notes unless I pay $25/month"
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "App is closing automatically when I like to edit the saved notes",
+    "at": "2026-04-15T05:58:53",
+    "score": 1
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "app closes automatically when editing saved notes",
+    "specific_issue": "UI Clutter",
     "price_mentioned": "None",
-    "quote": "App is closing automatically when I like to edit the saved notes."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "ads every time accessing a note",
-    "price_mentioned": "None",
-    "quote": "started playing ads every time I went to access a note"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "incoherent review",
-    "price_mentioned": "None",
-    "quote": "常台でいるたん、ヒールエレカドターでいる"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "too many ads",
-    "price_mentioned": "None",
-    "quote": "Too much ads"
+    "quote": "Awful, cluttered, ugly app. Weird update which gives you a cluttered homepage and you have to pay them to just have a normal appearing note app?",
+    "at": "2026-04-15T04:54:04",
+    "score": 2
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "no option to cancel subscription",
-    "price_mentioned": "None",
-    "quote": "I am trying to cancel my subscription but there is no option to do that under Manage my Subscription on Google"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "terrible app with ads and technical issues",
-    "price_mentioned": "None",
-    "quote": "Terrible app, starts with an ad for itself, then requires a subscription before tou can even check the app out."
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "locked out of notes due to not choosing pay option",
-    "price_mentioned": "None",
-    "quote": "Junk. locked out of everything I had on here cause I didnt choose the pay option after so long"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "unstable, slow, and full-screen pop-ups for premium",
-    "price_mentioned": "None",
-    "quote": "Awful, cluttered, ugly app. Weird update which gives you a cluttered homepage and you have to pay them to just have a normal appearing note app?"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "can't work on notes from multiple devices",
-    "price_mentioned": "None",
-    "quote": "I cannot work on a specific note from 2 devices."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "unusable without subscription and high price",
-    "price_mentioned": "$15/month",
-    "quote": "the subscription is way, WAY overpriced! they want 15 a month?"
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$15/mo",
+    "quote": "unusable without a subscription and the subscription is way, WAY overpriced! they want 15 a month?",
+    "at": "2026-04-14T19:17:58",
+    "score": 1
   },
   {
     "category": "Noise",
-    "specific_issue": "incoherent review",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
-    "quote": "never pay for a notes app"
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "can't add new notebooks",
-    "price_mentioned": "None",
-    "quote": "I just started to use the app today and it won't let me add new notebooks, can you fix this please."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "canceled due to price increase",
-    "price_mentioned": "None",
-    "quote": "Canceled due price increase"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "limited notes and constant pop-ups for subscription",
-    "price_mentioned": "None",
-    "quote": "Only 1 device can be linked. Notes' number is very limited."
+    "quote": "asdfghjkl",
+    "at": "2026-04-14T19:17:25",
+    "score": 1
   },
   {
     "category": "Performance & Reliability",
-    "specific_issue": "can't log in after recent upgrade",
+    "specific_issue": "Slow Loading",
     "price_mentioned": "None",
-    "quote": "was working great until a recent upgrade, now I can't even log in to get my info"
+    "quote": "動きが遅くてノートが開けない。新規作成したノートも一向に開かれない。削除はすぐできる、、、",
+    "at": "2026-04-14T18:58:37",
+    "score": 1
   },
   {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "lost files and data due to app changes",
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "After using it for more than 10 years, I decided to stop. terrible application it is becoming. I cannot access my files and lost them."
+    "quote": "Too much ads",
+    "at": "2026-04-14T16:08:35",
+    "score": 1
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Annual fee increased to no reason level",
-    "price_mentioned": "$None",
-    "quote": "unfortunately Evernote this was the end..."
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$10/yr",
+    "quote": "I moved to another app that I like much better and their subscription is 10 dollars for an entire year.",
+    "at": "2026-04-14T15:36:23",
+    "score": 2
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Off-Topic",
+    "price_mentioned": "None",
+    "quote": "never pay for a notes app",
+    "at": "2026-04-14T12:00:54",
+    "score": 1
   },
   {
     "category": "Performance & Reliability",
-    "specific_issue": "App does not work at all",
+    "specific_issue": "App Crash",
     "price_mentioned": "None",
-    "quote": "They've also really tanked the way it works on the web to try to force people into a paid subscription for any functionality at all."
+    "quote": "I just started to use the app today and it won't let me add new notebooks, can you fix this please.",
+    "at": "2026-04-13T18:58:27",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "None",
+    "quote": "Canceled due price increase",
+    "at": "2026-04-13T11:21:59",
+    "score": 1
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "App locks notes due to lack of choice",
-    "price_mentioned": "$None",
-    "quote": "it won't work and it locks the notes you've had for over a decade all because they want more of your money"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
+    "specific_issue": "UI Clutter",
     "price_mentioned": "None",
-    "quote": "terrible."
+    "quote": "This app used to be my favorite, not any more. Close to 17 years I have been using this app.",
+    "at": "2026-04-13T03:37:08",
+    "score": 1
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Price going up $7 for the same software",
-    "price_mentioned": "$7",
-    "quote": "Price going up $7 for the same software. Nothing new was added."
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "PDFs no longer opening in Evernote",
-    "price_mentioned": "None",
-    "quote": "there are tons of my PDF which afe no longer opening in Evernote"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "online use , not good"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Unable to renew subscription due to backend issues",
-    "price_mentioned": "$None",
-    "quote": "Am unable renew subscription due to issues at Evernote back end."
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$15/mo",
+    "quote": "It was a nice app about 10 years ago but now it turned into a pay-to-note app.",
+    "at": "2026-04-13T01:51:58",
+    "score": 1
   },
   {
     "category": "Performance & Reliability",
-    "specific_issue": "App freezes on gray screen",
+    "specific_issue": "Login Failure",
     "price_mentioned": "None",
-    "quote": "Many times when I attempt to load a note, the app just freezes on a gray screen"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Constant interruptions begging for premium version",
-    "price_mentioned": "$None",
-    "quote": "practically begging you to pay for the premium version"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Forced to pay a minimum £60 yearly subscription",
-    "price_mentioned": "£60/yearly",
-    "quote": "forced to pay a minimun (approx) £60 yearly subscription."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "9/4/2012: Great for making notes on the go"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Forced to quit due to greed",
-    "price_mentioned": "$None",
-    "quote": "Their greed ended the app that was the trust of many."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "terrible!"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Premium subscription price increased to $19/month",
-    "price_mentioned": "$13/month -> $19/month",
-    "quote": "paying $13 a month is already insane, but announcing they're going to $19 a month is absolutely bonkers."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "Very bad app"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Unskippable ad immediately after download",
-    "price_mentioned": "None",
-    "quote": "Opening this app, I was immediately shown an unskippable ad"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription price increase by $100 per year",
-    "price_mentioned": "$100/year",
-    "quote": "Subscription price increase by $100 per year"
+    "quote": "was working great until a recent upgrade, now I can't even log in to get my info. useless.",
+    "at": "2026-04-12T22:27:47",
+    "score": 1
   },
   {
     "category": "Data Loss & Syncing",
-    "specific_issue": "Lost data due to app malfunction",
+    "specific_issue": "Notes Deleted",
     "price_mentioned": "None",
-    "quote": "None of the notes I've made are even viewable, which led to a lot of lost data."
+    "quote": "After using it for more than 10 years, I decided to stop. terrible application it is becoming. I cannot access my files and lost them.",
+    "at": "2026-04-12T17:42:59",
+    "score": 1
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Asking £150 a year is insulting and insanity",
-    "price_mentioned": "£150/year",
-    "quote": "asking £150 a year is insulting and insanity"
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$160-$240/yr",
+    "quote": "I will cancel my subscription due to an unfair price increase",
+    "at": "2026-04-05T05:58:07",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Hidden Fees",
+    "price_mentioned": "$250",
+    "quote": "The extortion screen that you can't get beyond says to pay $250.",
+    "at": "2026-04-05T05:32:23",
+    "score": 1
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Unskippable ad immediately after download",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "Opening this app, I was immediately shown an unskippable ad"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Cost has recently skyrocketed!!",
-    "price_mentioned": "None",
-    "quote": "Cost has recently skyrocketed!!"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Immediately spammed when opening the app without the ability to skip the ad",
-    "price_mentioned": "None",
-    "quote": "immediately spammed when opening the app without the ability to skip the ad"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Asking price from popups every time you open the app is horrendous",
-    "price_mentioned": "£150/year",
-    "quote": "the asking price from the popups every time you open the app is horrendous"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Immediately spammed when opening the app without the ability to skip the ad",
-    "price_mentioned": "None",
-    "quote": "immediately spammed when opening the app without the ability to skip the ad"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Price goes up every year, quality is still basic/poor",
-    "price_mentioned": "None",
-    "quote": "Price goes up every year, quality is still basic/poor"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "Forever with this note... I wish!"
+    "quote": "used to just be a simple notes app, now it's a paid-only pile of bloat garbage",
+    "at": "2026-04-04T07:22:14",
+    "score": 1
   },
   {
     "category": "Performance & Reliability",
-    "specific_issue": "App crashes frequently",
+    "specific_issue": "App Crash",
     "price_mentioned": "None",
-    "quote": "great app but crashes frequently"
+    "quote": "crashes every time I open it",
+    "at": "2026-04-04T02:15:23",
+    "score": 1
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "After putting 500 notes in the app it locked me out unless I paid a monthly fee.",
+    "at": "2026-04-03T18:38:38",
+    "score": 1
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription price increase by $100 per year",
-    "price_mentioned": "$100/year",
-    "quote": "Subscription price increase by $100 per year"
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "User for 12 years, they finally got me to leave",
+    "at": "2026-04-03T13:20:22",
+    "score": 1
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Immediately spammed when opening the app without the ability to skip the ad",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "immediately spammed when opening the app without the ability to skip the ad"
+    "quote": "can't spend 2 seconds or do the most basic things without being asked to pay",
+    "at": "2026-04-02T23:41:51",
+    "score": 1
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Cost has recently skyrocketed!!",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$22/mo",
+    "quote": "raising price to 22 a month",
+    "at": "2026-04-02T21:41:34",
+    "score": 1
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
     "price_mentioned": "None",
-    "quote": "Cost has recently skyrocketed!!"
+    "quote": "Was great, updated and now won't open",
+    "at": "2026-04-02T06:52:25",
+    "score": 1
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "After updating required a password reset and still won't open.",
+    "at": "2026-04-01T21:13:21",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$9.99",
+    "quote": "First it was shown that it was free, then I asked for Rs 220, it was a waste.",
+    "at": "2026-04-01T19:12:43",
+    "score": 1
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Immediately spammed when opening the app without the ability to skip the ad",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "immediately spammed when opening the app without the ability to skip the ad"
+    "quote": "used to love this app. came back to it after several years to use in conjunction with my other note taking app and it is TERRIBLE now",
+    "at": "2026-04-01T14:35:32",
+    "score": 2
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Asking £150 a year is insulting and insanity",
-    "price_mentioned": "£150/year",
-    "quote": "asking £150 a year is insulting and insanity"
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "I paid for this and now then they made it uncompatible with chromebooks",
+    "at": "2026-04-01T12:37:44",
+    "score": 2
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "Freeze on Launch",
+    "price_mentioned": "None",
+    "quote": "Freezes up on trying to open app on android phone",
+    "at": "2026-03-31T20:55:06",
+    "score": 1
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Immediately spammed when opening the app without the ability to skip the ad",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "immediately spammed when opening the app without the ability to skip the ad"
+    "quote": "Evernote devs are a bunch of tards. The latest update crashes incessentally so I rolled back to a previous version",
+    "at": "2026-03-31T19:30:01",
+    "score": 1
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Price goes up every year, quality is still basic/poor",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "totally 3rd class service",
+    "at": "2026-03-31T19:02:43",
+    "score": 1
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
     "price_mentioned": "None",
-    "quote": "Price goes up every year, quality is still basic/poor"
+    "quote": "After putting 500 notes in the app it locked me out unless I paid a monthly fee.",
+    "at": "2026-03-31T15:23:35",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "5 years ago it was great. now it just gets worse and worse",
+    "at": "2026-03-31T14:11:03",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "Evernote used to be wonderful when I installed it first. over the years it has become more about money than anything ekse",
+    "at": "2026-03-31T12:16:34",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "I unsynced several times because I went back to the Free version, then upgraded to the Standard version",
+    "at": "2026-03-31T06:57:39",
+    "score": 2
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "After putting 500 notes in the app it locked me out unless I paid a monthly fee.",
+    "at": "2026-03-31T02:14:29",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "THIS APP IS NOW EXTORTION",
+    "at": "2026-03-30T21:15:50",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "unusable!",
+    "at": "2026-03-30T17:28:57",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "was the best app. Now its useless",
+    "at": "2026-03-30T01:05:55",
+    "score": 2
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "Why so many changes? But the App is so good I have been using it for more then 5 years",
+    "at": "2026-03-30T00:30:27",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "Made me watch animation for 20 seconds b4 I could login. I am a paid subscriber.",
+    "at": "2026-03-29T23:53:14",
+    "score": 1
   },
   {
     "category": "Noise",
-    "specific_issue": "Incoherent review",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
-    "quote": "What reason is the price going up? Are there additional features being added?"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "App crashes after login",
-    "price_mentioned": "None",
-    "quote": "It's rare to be able to open the app and immediately take a note..."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Too expensive",
-    "price_mentioned": "None",
-    "quote": "too expensive to or my needs"
+    "quote": "that is great",
+    "at": "2026-03-29T18:37:53",
+    "score": 2
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Unwanted AI features and ads",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "they recently did a several 100% price increase for useless AI features that nobody wants"
+    "quote": "Unusable with all of the ads, single device restriction, and pop ups.",
+    "at": "2026-03-29T17:58:43",
+    "score": 1
   },
   {
     "category": "Data Loss & Syncing",
-    "specific_issue": "Notes disappeared after update",
+    "specific_issue": "Sync Failure",
     "price_mentioned": "None",
-    "quote": "I am sobbing, what happened to my notes?! My notes from class were in there, my book I was writing was in there,"
+    "quote": "Went from being really good to being absolutely unusable. None of the notes I've made are even viewable, which led to a lot of lost data. All it does is spin the loading bar, without showing the note I made.",
+    "at": "2026-03-29T07:32:31",
+    "score": 1
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Price increase of 50% for annual subscription",
-    "price_mentioned": "$195/year",
-    "quote": "The app is great and useful but you just jacked up the annual subscription price by FIFTY PERCENT! 195 PER YEAR!!"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Price increase of 90% for subscription",
-    "price_mentioned": "$195/year",
-    "quote": "Prices went up by 90%, bundling advanced features I don’t need,"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Sync glitches and device limitations",
-    "price_mentioned": "None",
-    "quote": "I had numerous sync glitches in the past, possibly have been fixed now."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Double price increase for subscription",
-    "price_mentioned": "$195/year",
-    "quote": "Update as of March 2026: double the price,"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Notes inaccessible due to account picker issue",
-    "price_mentioned": "None",
-    "quote": "Haven't used Evernote in a few years and just tried logging in to access some old notes."
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$100/yr",
+    "quote": "having trouble cancelling subscription",
+    "at": "2026-03-28T21:16:12",
+    "score": 1
   },
   {
     "category": "Performance & Reliability",
-    "specific_issue": "Synchronization issues and device limitations",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "This app worked well for me for years. I recommended it. But after a major update years ago, problems galore! The problems have varied over the years since, but still, problems.",
+    "at": "2026-03-28T16:43:25",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7/yr",
+    "quote": "Price goes up every year, quality is still basic/poor",
+    "at": "2026-03-27T00:46:34",
+    "score": 1
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "Forever with this note... I wish!",
+    "at": "2026-03-26T05:53:13",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "Update 03/25/2026: This has become hot trash, and trying to user the app at all is a complete nightmare.",
+    "at": "2026-03-26T03:31:00",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Hidden Fees",
+    "price_mentioned": "$250 for 9 mins",
+    "quote": "30 days and 700 in charges later Im a little sore . On fairness they are moving billing and someone at Google hit something wrong because",
+    "at": "2026-03-25T18:38:43",
+    "score": 2
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "really terrible scam of assistant which takes all of your notes on one device and then extorts you for money to transfer that information to another device.",
+    "at": "2026-03-24T22:23:27",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$100/yr",
+    "quote": "Subscription price increase by $100 per year, as a thankyou for my 7 year's of loyalty?",
+    "at": "2026-03-24T16:47:46",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "£150/yr",
+    "quote": "I still like the app, and had used it for many years for free, but the asking price from the popups every time you open the app is horrendous.",
+    "at": "2026-03-24T12:43:55",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "Opening this app, I was immediately shown an unskippable ad, for Evernote, the app I've just downloaded.",
+    "at": "2026-03-24T00:01:08",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "Evernote has gotten way too greedy with its rate hikes.",
+    "at": "2026-03-23T23:56:43",
+    "score": 2
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "below hasn't changed or gotten better. immediately spammed when opening the app without the ability to skip the ad.",
+    "at": "2026-03-23T15:02:45",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "None",
+    "quote": "Hot Garbage . Bought by some greedy , useless firm who basically destroyed it.",
+    "at": "2026-03-23T09:42:39",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "after 20 years with this program at the center of my organization efforrs, I'm dumping it as soon as I can migrate my data to something else.",
+    "at": "2026-03-23T07:18:19",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "None",
+    "quote": "What reason is the price going up? Are there additional features being added?",
+    "at": "2026-03-23T00:18:50",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "pathetic.. just bring the old Evernote back",
+    "at": "2026-03-22T16:35:19",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "literally unusable because of the backed in ads to buy premium.",
+    "at": "2026-03-22T05:07:07",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "constant in-app harassment from \"upgrade now\" ads makes this app unusable.",
+    "at": "2026-03-20T19:12:01",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$195/yr",
+    "quote": "The app is great and useful but you just jacked up the annual subscription price by FIFTY PERCENT! 195 PER YEAR!!",
+    "at": "2026-03-20T12:55:55",
+    "score": 2
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "too much nonsense when starting up. not good at all.",
+    "at": "2026-03-20T12:18:29",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Hidden Fees",
+    "price_mentioned": "$4/mo",
+    "quote": "app is good but I pay through the app and Google app store is double charging me. how do I stop Google for charging me 4 bucks a month?",
+    "at": "2026-03-20T10:24:13",
+    "score": 1
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "I had numerous sync glitches in the past, possibly have been fixed now.",
+    "at": "2026-03-20T01:25:22",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "they recently did a several 100% price increase for useless AI features that nobody wants and their support is non-existent.",
+    "at": "2026-03-20T00:44:31",
+    "score": 1
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "Garbage Simulator. It does that well.",
+    "at": "2026-03-19T20:30:38",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "I've had this app for several years now and it's just steadily gotten worse and worse until it's pure trash.",
+    "at": "2026-03-19T09:46:07",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$14.99/mo",
+    "quote": "The app is great and useful but you just jacked up the annual subscription price by FIFTY PERCENT! 195 PER YEAR!!",
+    "at": "2026-03-19T08:33:27",
+    "score": 1
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "I am sobbing, what happened to my notes?! My notes from class were in there, my book I was writing was in there, what did you do?!",
+    "at": "2026-03-18T18:28:33",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$120/yr",
+    "quote": "Downgrading from 4 stars to 2 stars. I have loved this app since I first found it, but recent changes are changing that.",
+    "at": "2026-03-18T16:07:42",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "too much nonsense when starting up. not good at all.",
+    "at": "2026-03-18T06:43:01",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$195/yr",
+    "quote": "Update as of March 2026: double the price, cramming AI down my throat, no ability to export .ENEX files even from the desktop app,",
+    "at": "2026-03-18T03:39:30",
+    "score": 1
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "Not only is the synchroniztion is not working, they reduced the number of permited devices to one.",
+    "at": "2026-03-17T12:21:31",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$195/yr",
+    "quote": "I left a 5-star review in 2017 saying “Great app, got all my notes organized.” Now in March 2026, I changed that to a terrible 1 star.",
+    "at": "2026-03-17T11:12:10",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "constant in-app harassment from \"upgrade now\" ads makes this app unusable.",
+    "at": "2026-03-15T22:35:11",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Hidden Fees",
+    "price_mentioned": "$4/mo",
+    "quote": "app is good but I pay through the app and Google app store is double charging me. how do I stop Google for charging me 4 bucks a month?",
+    "at": "2026-03-15T20:14:10",
+    "score": 1
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "I had numerous sync glitches in the past, possibly have been fixed now.",
+    "at": "2026-03-15T17:33:46",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "they recently did a several 100% price increase for useless AI features that nobody wants and their support is non-existent.",
+    "at": "2026-03-15T03:52:16",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "too much nonsense when starting up. not good at all.",
+    "at": "2026-03-15T01:20:06",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$120/yr",
+    "quote": "Downgrading from 4 stars to 2 stars. I have loved this app since I first found it, but recent changes are changing that.",
+    "at": "2026-03-14T21:02:39",
+    "score": 1
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "I am sobbing, what happened to my notes?! My notes from class were in there, my book I was writing was in there, what did you do?!",
+    "at": "2026-03-14T18:15:17",
+    "score": 1
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "Guess it was just a matter of time till the company got greedy and ruined the app.",
+    "at": "2026-03-14T16:31:31",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "constant in-app harassment from \"upgrade now\" ads makes this app unusable.",
+    "at": "2026-03-14T15:13:44",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$14.99/mo",
+    "quote": "The app is great and useful but you just jacked up the annual subscription price by FIFTY PERCENT! 195 PER YEAR!!",
+    "at": "2026-03-14T12:09:23",
+    "score": 1
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
     "price_mentioned": "None",
     "quote": "Not only is the synchroniztion is not working, they reduced the number of permited devices to one."
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Price increase for subscription with limited notes",
-    "price_mentioned": "$7/month",
-    "quote": "they clam that personal plan you get 1000 note however i saddly made subscription on this plan and keep geting notification to pay extra for higher plan"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Tricked into a subscription with limited notes",
-    "price_mentioned": "$7/month",
-    "quote": "NO⭐️ - Tricked me into a subscription by offering a discount.This sub wasn't for the same thing as my previous one,"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "Garbage Simulator. It does that well."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Unwanted ads and upgrade harassment",
-    "price_mentioned": "None",
-    "quote": "constant in-app harassment from “upgrade now” ads makes this app unusable."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "Very useful"
+    "specific_issue": "Hidden Fees",
+    "price_mentioned": "$4/mo",
+    "quote": "app is good but I pay through the app and Google app store is double charging me. how do I stop Google for charging me 4 bucks a month?"
   },
   {
     "category": "Data Loss & Syncing",
-    "specific_issue": "Can't access old files without paying",
+    "specific_issue": "Sync Failure",
     "price_mentioned": "None",
-    "quote": "I cant access docs which I created years ago. Now I must pay just to open my old files and back them up."
+    "quote": "I had numerous sync glitches in the past, possibly have been fixed now."
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Overpriced for what you get",
-    "price_mentioned": "$24.99/month",
-    "quote": "24.99 monthly for AI bs"
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "they recently did a several 100% price increase for useless AI features that nobody wants and their support is non-existent."
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "too much nonsense when starting up. not good at all."
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$120/yr",
+    "quote": "Downgrading from 4 stars to 2 stars. I have loved this app since I first found it, but recent changes are changing that."
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "I am sobbing, what happened to my notes?! My notes from class were in there, my book I was writing was in there, what did you do?!"
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "there's not a better example of the word \"enshittification\" than this product."
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "constant in-app harassment from \"upgrade now\" ads makes this app unusable."
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$14.99/mo",
+    "quote": "The app is great and useful but you just jacked up the annual subscription price by FIFTY PERCENT! 195 PER YEAR!!"
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "Not only is the synchroniztion is not working, they reduced the number of permited devices to one."
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Hidden Fees",
+    "price_mentioned": "$4/mo",
+    "quote": "app is good but I pay through the app and Google app store is double charging me. how do I stop Google for charging me 4 bucks a month?"
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "I had numerous sync glitches in the past, possibly have been fixed now."
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "they recently did a several 100% price increase for useless AI features that nobody wants and their support is non-existent."
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "too much nonsense when starting up. not good at all."
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$120/yr",
+    "quote": "Downgrading from 4 stars to 2 stars. I have loved this app since I first found it, but recent changes are changing that."
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "I am sobbing, what happened to my notes?! My notes from class were in there, my book I was writing was in there, what did you do?!"
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "Very useful",
+    "at": "2026-03-14T11:49:58",
+    "score": 1
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "I cant access docs which I created years ago. Now I must pay just to open my old files and back them up.",
+    "at": "2026-03-13T20:05:17",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$24.99/mo",
+    "quote": "24.99 monthly for AI bs. LMAO BYE.",
+    "at": "2026-03-12T21:55:04",
+    "score": 1
   },
   {
     "category": "Missing Features",
-    "specific_issue": "Free version too limited",
+    "specific_issue": "No Offline Mode",
     "price_mentioned": "None",
-    "quote": "I miss Evernote. Used to be my favorite until it asked for subscriptions all the time."
+    "quote": "Might as well use a Word document at this point.",
+    "at": "2026-03-12T14:53:22",
+    "score": 1
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Too many ads and poor user experience",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "lots of ads toxic uninstall immediately"
+    "quote": "lots of ads toxic uninstall immediately",
+    "at": "2026-03-12T13:27:06",
+    "score": 1
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "Slow Loading",
+    "price_mentioned": "None",
+    "quote": "worst app...it takes so much time to load!!",
+    "at": "2026-03-12T13:18:32",
+    "score": 1
   },
   {
     "category": "Data Loss & Syncing",
-    "specific_issue": "Account hacked, couldn't remove hacker's device",
+    "specific_issue": "Sync Failure",
     "price_mentioned": "None",
-    "quote": "My account was hacked. When I couldn't remove the hackers device connected to my account, they couldn't/wouldn't help me to disable the foreign device accessing my notes."
+    "quote": "I have created 25 notes and each time I try to create a note I am told my plan limits me to 50 notes and I have to upgrade to the paid version.",
+    "at": "2026-03-12T08:19:07",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$24.99/mo",
+    "quote": "I'll be uninstalling shortly due to another subscription price increase.",
+    "at": "2026-03-12T07:30:28",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "Apart from introducing things that makes the app frustrating all the time, like the syncing paused message EVERY time you re-open the app causing the note to jump up and down when you try to click on someting,",
+    "at": "2026-03-11T11:51:06",
+    "score": 1
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "Can't even get ahold of customer support. Absolutely revolting service.",
+    "at": "2026-03-11T09:49:13",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "One of the best note app, i really loved and used for Years.. But now completely unusable due to ads.",
+    "at": "2026-03-10T21:43:02",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$24.99/mo",
+    "quote": "don't waste your time on this price change frequently",
+    "at": "2026-03-10T18:49:28",
+    "score": 1
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "Duplicate all your notes ( taking alot of space) Basics like: page # in document is no at option ( making hard to access your notes in a easy way)",
+    "at": "2026-03-10T10:35:28",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$24.99/mo",
+    "quote": "i have been using this app since 2016 but sadly i have to switch to some other notetaking app.",
+    "at": "2026-03-10T09:42:21",
+    "score": 1
   },
   {
     "category": "Missing Features",
-    "specific_issue": "Note creation limited by plan tier",
+    "specific_issue": "No Offline Mode",
     "price_mentioned": "None",
-    "quote": "Used all the time. Then the plan tiers for evernote got revamped which limited note creation."
+    "quote": "I used all the time. Then the plan tiers for evernote got revamped which limited note creation.",
+    "at": "2026-03-10T09:23:02",
+    "score": 1
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Can't subscribe due to form issues",
-    "price_mentioned": "None",
-    "quote": "I can't get into my account no matter how I try to subscribe."
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$24.99/mo",
+    "quote": "You're trying too hard pushing for subscription.",
+    "at": "2026-03-10T06:12:14",
+    "score": 1
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "App is bloated and full of AI features",
-    "price_mentioned": "$24.99/month",
-    "quote": "24.99 monthly for AI bs"
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "Evernote was fantastic, one of the best live editing collaborative programs so I could easily share notes with my writing friends.",
+    "at": "2026-03-09T19:02:58",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$24.99/mo",
+    "quote": "I miss Evernote. Used to be my favorite until it asked for subscriptions all the time.",
+    "at": "2026-03-09T13:42:10",
+    "score": 1
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "It was really really good until I can't use it on multiple devices anymore.",
+    "at": "2026-03-08T08:27:47",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$24.99/mo",
+    "quote": "Overpriced for what you get.",
+    "at": "2026-03-07T03:45:40",
+    "score": 1
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "gross. made me watch a long intro when I first wanted to use it,",
+    "at": "2026-03-07T00:47:08",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$24.99/mo",
+    "quote": "Textbook example of how to set a once good app on fire and send users running away.",
+    "at": "2026-03-06T23:29:24",
+    "score": 1
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "My account was hacked.",
+    "at": "2026-03-06T17:52:17",
+    "score": 1
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$24.99/mo",
+    "quote": "Subscription canceled.",
+    "at": "2026-03-06T16:22:26",
+    "score": 1
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "asdfghjkl",
+    "at": "2026-03-06T05:21:06",
+    "score": 1
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "Latest edition is crashing continuously",
+    "at": "2026-02-03T17:29:23",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$99/yr",
+    "quote": "The simplest paid plan is going up to $99/year",
+    "at": "2026-02-01T23:43:36",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "half the time the app will not open to view notes",
+    "at": "2026-01-31T13:15:32",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$250/yr",
+    "quote": "January 2026 Update: I just got an email saying they are increasing the subscription fee to $250/year",
+    "at": "2026-01-30T20:45:49",
+    "score": 2
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "no shot am i watching a forced tutorial ad on an app ive already downloaded",
+    "at": "2026-01-30T20:00:25",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "had evernote advance purchased it last year and just in a year price is double now",
+    "at": "2026-01-30T01:32:10",
+    "score": 2
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "this app used to be good when I was able to synch on multiple devices at no cost",
+    "at": "2026-01-28T08:08:13",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "I just exited out of 3 ads just to view one note",
+    "at": "2026-01-28T06:42:36",
+    "score": 2
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "crashes every time I open it",
+    "at": "2026-01-27T21:26:51",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$7.99/mo",
+    "quote": "it says I'm limited to 50 notes on the free plan....I only have 18 and it says I'm at my limit??",
+    "at": "2026-01-24T08:34:59",
+    "score": 2
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "a company which cares more about profits than the user experience",
+    "at": "2026-01-23T14:17:50",
+    "score": 2
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "crashes once every couple minutes",
+    "at": "2026-01-21T18:57:54",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$250/yr",
+    "quote": "I'm willing to pay for a useful app, but $250/year is CRAZY when M365 is 1/2 the price",
+    "at": "2026-01-20T23:15:13",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "you cannot open the app without being blasted by a million banners asking you to buy the premium membership",
+    "at": "2026-01-20T23:13:54",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "Slow Loading",
+    "price_mentioned": "None",
+    "quote": "Clunky and slow, lots of hiccups. Way too resource heavy for a note keeper.",
+    "at": "2026-01-20T16:32:17",
+    "score": 2
   },
   {
     "category": "Missing Features",
-    "specific_issue": "Free version too limited",
+    "specific_issue": "No Simple Text Editor",
     "price_mentioned": "None",
-    "quote": "I miss Evernote. Used to be my favorite until it asked for subscriptions all the time."
+    "quote": "the creeping feature creature has gotten out of hand",
+    "at": "2026-01-17T16:15:08",
+    "score": 2
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription price increase",
-    "price_mentioned": "$24.99/month",
-    "quote": "24.99 monthly for AI bs"
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$3/mo",
+    "quote": "A great to use app but subscription is too expensive. I would consider only if it's like below $3 a month.",
+    "at": "2026-01-16T15:12:08",
+    "score": 2
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "App is frustrating and demanding money",
+    "specific_issue": "UI Clutter",
     "price_mentioned": "None",
-    "quote": "Apart from introducing things that makes the app frustrating all the time, like the syncing paused message EVERY time you re-open the app causing the note to jump up and down when you try to click on someting"
+    "quote": "very complicate and sometimes difficult to access",
+    "at": "2026-01-15T06:45:42",
+    "score": 2
   },
   {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
     "price_mentioned": "None",
-    "quote": "Might as well use a Word document at this point."
+    "quote": "It seems to have worked - fingers crossed",
+    "at": "2026-01-14T04:55:01",
+    "score": 2
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "this app used to be good when I was able to synch on multiple devices at no cost",
+    "at": "2026-01-14T02:30:18",
+    "score": 2
   },
   {
     "category": "Missing Features",
-    "specific_issue": "Copy to Clipboard feature doesn't work",
+    "specific_issue": "No Offline Mode",
     "price_mentioned": "None",
-    "quote": "Only pretends to \"Copy to Clipboard\" though with \"Android\" fails to do so."
+    "quote": "I would really prefer a much simpler text editor.",
+    "at": "2026-01-13T14:48:32",
+    "score": 3
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription price increase",
-    "price_mentioned": "$24.99/month",
-    "quote": "You're trying too hard pushing for subscription"
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$250/yr",
+    "quote": "January 2026 Update: I just got an email saying they are increasing the subscription fee to $250/year",
+    "at": "2026-01-12T04:30:51",
+    "score": 2
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "App is frustrating and demanding money",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "Apart from introducing things that makes the app frustrating all the time, like the syncing paused message EVERY time you re-open the app causing the note to jump up and down when you try to click on someting"
+    "quote": "Greed kills all. this app was my go to app for note taking and organization.",
+    "at": "2026-01-11T16:21:56",
+    "score": 2
   },
   {
-    "category": "Missing Features",
-    "specific_issue": "Widget feature no longer supported",
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
     "price_mentioned": "None",
-    "quote": "i have been using this app since 2016 but sadly i have to switch to some other notetaking app."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Premium price too costly",
-    "price_mentioned": "$24.99/month",
-    "quote": "Premium price of evernote is very costly"
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "Note creation limited by plan tier",
-    "price_mentioned": "None",
-    "quote": "I have created 25 notes and each time I try to create a note I am told my plan limits me to 50 notes and I have to upgrade to the paid version."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription price increase",
-    "price_mentioned": "$24.99/month",
-    "quote": "I'll be uninstalling shortly due to another subscription price increase."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "App is frustrating and demanding money",
-    "price_mentioned": "None",
-    "quote": "Apart from introducing things that makes the app frustrating all the time, like the syncing paused message EVERY time you re-open the app causing the note to jump up and down when you try to click on someting"
+    "quote": "crashes once every couple minutes",
+    "at": "2026-01-10T08:52:45",
+    "score": 2
   },
   {
     "category": "Noise",
-    "specific_issue": "Incoherent review",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
-    "quote": "worst app...it takes so much time to load!!"
+    "quote": "asdfghjkl",
+    "at": "2026-01-10T05:35:40",
+    "score": 2
   },
   {
-    "category": "Missing Features",
-    "specific_issue": "Widget feature no longer supported",
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "i have been using this app since 2016 but sadly i have to switch to some other notetaking app."
+    "quote": "really sad. nothing against a company wanting to make money but this isn't the way to go about it."
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription price increase",
-    "price_mentioned": "$24.99/month",
-    "quote": "don't waste your time on this price change frequently"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "App is frustrating and demanding money",
-    "price_mentioned": "None",
-    "quote": "One of the best note app, i really loved and used for Years.. But now completely unusable due to ads."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "Apart from introducing things that makes the app frustrating all the time, like the syncing paused message EVERY time you re-open the app causing the note to jump up and down when you try to click on someting"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Account hacked, couldn't remove hacker's device",
-    "price_mentioned": "None",
-    "quote": "My account was hacked. When I couldn't remove the hackers device connected to my account, they couldn't/wouldn't help me to disable the foreign device accessing my notes."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "App is frustrating and demanding money",
-    "price_mentioned": "None",
-    "quote": "Duplicate all your notes ( taking alot of space) Basics like: page # in document is no at option ( making hard to access your notes in a easy way)"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "ads and pop-ups make it unusable",
-    "price_mentioned": "None",
-    "quote": "has been getting slowly more bloated with pop ups over the years"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "can't access notes due to spam ads",
-    "price_mentioned": "None",
-    "quote": "it worked great but now can't access the notes because of spam ads"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "paid options are not realistic for simple note-taking",
-    "price_mentioned": "$100+ per year",
-    "quote": "Great app for saving notes but unfortunately the paid options are not realistic!"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "ads and pop-ups make it unusable",
-    "price_mentioned": "None",
-    "quote": "have used this app for years, but the ads and pop-ups you have to fight thru after this latest uodate have rendered it basically unusable"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "subscription is too expensive",
-    "price_mentioned": "WAY too expensive",
-    "quote": "Long term user and fan of this app, but the subscription is WAY too expensive."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "ads are intrusive and 'kidnap' your notes",
-    "price_mentioned": "None",
-    "quote": "The App is super useful, but the way the ads are totally intrusive and \"kidnap\" your notes is beyond annoying."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "ads are insane now",
-    "price_mentioned": "None",
-    "quote": "bummed. *** Post 2/6/2026 update... the ads are insane now"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "can't get past ads in free version",
-    "price_mentioned": "None",
-    "quote": "Can't get past ads at all in free version."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "ads are too aggressive",
-    "price_mentioned": "None",
-    "quote": "It was good until the ads got too aggressive."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "ads are insanely intrusive",
-    "price_mentioned": "None",
-    "quote": "The ads are insanely intrusive; frequent, long, with volume."
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "starting forcing ads",
-    "price_mentioned": "None",
-    "quote": "Starting forcing ads. Will switch to another platform."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "ads are too much",
-    "price_mentioned": "None",
-    "quote": "Forcing you to sit through 30 second ads before you can access your notes is too much."
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "ads 'kidnap' your notes",
-    "price_mentioned": "None",
-    "quote": "The App is super useful, but the way the ads are totally intrusive and \"kidnap\" your notes is beyond annoying."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "interface is cumbersome",
-    "price_mentioned": "None",
-    "quote": "Good for archiving lots of longer notes. However, has a very cumbersome interface,"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "app feels clunky and not easy to use",
-    "price_mentioned": "None",
-    "quote": "used to love evernote... and have paid for subscriptions many times but it now feels clunky and not easy to use."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "interface is even more cumbersome",
-    "price_mentioned": "None",
-    "quote": "2026 update: Bugs are gone, but the interface is even more cumbersome,"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "app is no longer rock solid",
-    "price_mentioned": "None",
-    "quote": "Increasing complexity of this app is very frustrating. No longer rock solid."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "ads are intrusive and 'kidnap' your notes",
-    "price_mentioned": "None",
-    "quote": "The App is super useful, but the way the ads are totally intrusive and \"kidnap\" your notes is beyond annoying."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "subscription fees are exorbitant",
-    "price_mentioned": "exorbitant subscription fees",
-    "quote": "As of today, I've started getting full-screen pop-up ads that cannot be skipped or closed every time I open the app,"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "Propagandas abusivas com Áudio ao abrir o aplicativo."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "interface is cumbersome and overrides Android settings",
-    "price_mentioned": "None",
-    "quote": "2026 update: Bugs are gone, but the interface is even more cumbersome,"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "app feels slow sometimes",
-    "price_mentioned": "None",
-    "quote": "It's so slow sometimes it drives me mental."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "asdfghjkl"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "ads are intrusive and 'kidnap' your notes",
-    "price_mentioned": "None",
-    "quote": "The App is super useful, but the way the ads are totally intrusive and \"kidnap\" your notes is beyond annoying."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "subscription fees are too high",
-    "price_mentioned": "$100+ per year",
-    "quote": "Great app for saving notes but unfortunately the paid options are not realistic!"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "It is no longer easy to use. I can't find my data. So why am I paying for this?! Horrible!!"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "crashing continuously",
-    "price_mentioned": "None",
-    "quote": "Latest edition is crashing continuously"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "switched to only one device for free",
-    "price_mentioned": "None",
-    "quote": "this app used to be good when I was able to synch on multiple devices at no cost"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "forced tutorial ad",
-    "price_mentioned": "None",
-    "quote": "no shot am i watching a forced tutorial ad on an app ive already downloaded"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "price doubled in a year",
-    "price_mentioned": "$99/year",
-    "quote": "had evernote advance purchased it last year and just in a year price is double now"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "disabling use of long term user content until you pay each year more",
-    "price_mentioned": "None",
-    "quote": "Now, Evernote has become greedy in terms of just focusing on extracting money"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "added too many useless features that make it run slowly",
-    "price_mentioned": "None",
-    "quote": "added too many useless features that make it run slowly"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "crashing once every couple minutes",
-    "price_mentioned": "$7.99/month",
-    "quote": "Just downloaded it yesterday. Saw the potential so I immediately opted for the premium version"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "limited to 50 notes on the free plan",
-    "price_mentioned": "None",
-    "quote": "it says I'm limited to 50 notes on the free plan....I only have 18 and it says I'm at my limit??"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "app will not open to view notes",
-    "price_mentioned": "None",
-    "quote": "Not as good as it used to be, half the time the app will not open to view notes"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "ads intrusion",
-    "price_mentioned": "None",
-    "quote": "this app now sucks! They have really ruined this on many fronts"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "bombarded with ads",
-    "price_mentioned": "None",
-    "quote": "I get bombarded with ads and it wasn't always so"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "clipper has suddenly stopped working",
-    "price_mentioned": "$99/year",
-    "quote": "DEV: I've been your paying customer for years. So far I've got 9,253 notes!"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "subscription is too expensive",
-    "price_mentioned": "None",
-    "quote": "A great to use app but subscription is too expensive"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "creeping feature creature has gotten out of hand",
-    "price_mentioned": "None",
-    "quote": "the multiplatform system still works for me, but the creeping feature creature has gotten out of hand"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "It seems to have worked - fingers crossed"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "clunky and slow, lots of hiccups",
-    "price_mentioned": "None",
-    "quote": "Clunky and slow, lots of hiccups. Way too resource heavy for a note keeper."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "creeping feature creature has gotten out of hand",
-    "price_mentioned": "None",
-    "quote": "the multiplatform system still works for me, but the creeping feature creature has gotten out of hand"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "subscription fee to $250/year is CRAZY",
-    "price_mentioned": "$250/year",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$250/yr",
     "quote": "January 2026 Update: I just got an email saying they are increasing the subscription fee to $250/year"
   },
   {
-    "category": "Performance & Reliability",
-    "specific_issue": "hard time picking font and highlight color",
+    "category": "Missing Features",
+    "specific_issue": "No Offline Mode",
     "price_mentioned": "None",
-    "quote": "I've been using this app for a few days. I've been having a hard time picking font and highlight color"
+    "quote": "I would really prefer a much simpler text editor."
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "very complicate and sometimes difficult to access",
+    "specific_issue": "UI Clutter",
     "price_mentioned": "None",
     "quote": "very complicate and sometimes difficult to access"
   },
   {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "price increases and constant ads to upgrade got to be too much",
-    "price_mentioned": "None",
-    "quote": "Price increases and constant ads to upgrade got to be too much, and many times the app wouldn't even start."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "creeping feature creature has gotten out of hand",
-    "price_mentioned": "None",
-    "quote": "the multiplatform system still works for me, but the creeping feature creature has gotten out of hand"
-  },
-  {
     "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "Greed kills all. this app was my go to app for note taking and organization."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "subscription is too expensive",
-    "price_mentioned": "$3 a month",
-    "quote": "A great to use app but subscription is too expensive. I would consider only if it's like below $3 a month."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Unskippable introduction video upon starting the app",
-    "price_mentioned": "None",
-    "quote": "unskippable introduction video upon starting the app"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Naggy unless you're paying a subscription, unskippable ads before opening the app",
-    "price_mentioned": "$249-$299/year",
-    "quote": "Really naggy unless you're paying a subscription. edit: I went back in to retrieve some notes. there are now unskippable ads before you can open the app"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Features not taking effect after paying, pop-up telling me to subscribe",
-    "price_mentioned": "$129/year",
-    "quote": "I love the simplicity of the app so I subscribed. But after paying, the features covered by my subscription did not take effect."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "Samsung S7+ will no longer supported to write notes by hand in Evernote."
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Too long to load",
-    "price_mentioned": "None",
-    "quote": "too long to load"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Basic app functionality locked behind $249-$299/year subscription",
-    "price_mentioned": "$99-$179 starter plan",
-    "quote": "From 5 Stars to 2. Evernote is reliable, fast, simple, and enjoyable - I happily paid $129/year."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "No way to skip the introduction when the app opens",
-    "price_mentioned": "None",
-    "quote": "no way to skip the introduction when the app open this is frustrating"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Free version riddled with ads pushing you to pay for the paid version",
-    "price_mentioned": "$7.99/month",
-    "quote": "completely unusable free version that is riddled with ads pushing you to pay for the ridiculously expensive paid version."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "there free app is basically become non-existent"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Unskippable introduction video, heavy-handed with push for subscription, randomly stalls and stops responding to input",
-    "price_mentioned": "None",
-    "quote": "I signed up for Evernote in 2015. The app has gone downhill since then."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Navigating plans is a nightmare",
-    "price_mentioned": "None",
-    "quote": "Functionally good, but navigating plans is a nightmare."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "How do you update?? App stops and I can't get in"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Annoying prompt of subscription, disturbing one device only mandate logging out",
-    "price_mentioned": "None",
-    "quote": "Annoying prompt of subscription and disturbing one device only mandtray logging out,nothing better than google keep and Microsoft one note combined , uninstalled"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Last update has screwed with me again, app crashes every time I try to open it",
-    "price_mentioned": "$7.99/month",
-    "quote": "Been using this app for years. Last update has screwed with me again."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription tiers are segmented in a mess, transitioned to a plan with less functionality and then asked to continue with a higher priced subscription",
-    "price_mentioned": "$249-$299/year",
-    "quote": "Evernote tells me to take a certain subscription to continue using the app."
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Service is about seizing on your information and not letting it go anywhere, doesn't properly share to any other app",
-    "price_mentioned": "None",
-    "quote": "I regret having so much useful material collected in Evernote, because the service is actually about seizing on your information and then not letting it go anywhere."
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Limit reached even though I have only created 4 out of the 50 notes for the basic plan",
-    "price_mentioned": "$7.99/month",
-    "quote": "This app used to be my go to for scanning important documents. Now it's almost impossible to use."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Keeps crashing and not responding",
-    "price_mentioned": "None",
-    "quote": "I kept pressing unbold and it kept reverting. keeps crashing and not responding."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "oK edited: have been using this app over 10 years but its definitely time to leave this platform."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Too many pop-ups to buy a subscription",
-    "price_mentioned": "None",
-    "quote": "Wow, every single time I'm prompted to buy a plan. Even when I switch between notes, if this doesn't change I'll be looking for another app to use"
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "No way to export bulk notes",
-    "price_mentioned": "None",
-    "quote": "please can you provide a way for people to export bulk notes. We're tired of this foolishness."
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Faster load time, but still has issues with shortcuts not working on the desktop version",
-    "price_mentioned": "None",
-    "quote": "Faster load time. Many pop ups to buy a subscription. Too little too late."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Money hungry, restricts access to notes when can't afford payment",
-    "price_mentioned": "None",
-    "quote": "it's sooo disheartening to see how money hungry this app is"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "2012 5 star review This app is really nice 2025 2 star review evernote has become disappointing."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Restricting devices to force payment",
-    "price_mentioned": "$0.99/month",
-    "quote": "Sadly the app eventually started restricting the number of devices you can connect yourself to as a plot to make you pay for a very basic low cost service"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "It's not good. There are to make adds!"
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "Limited free trial, can't duplicate notes",
-    "price_mentioned": "None",
-    "quote": "lies about 1 notebook with 50notes for free trial when me only have 17"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "App is very slow and lags all the time",
-    "price_mentioned": "None",
-    "quote": "very slow and lags all the time on both my computer and phone"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Public notes include account info",
-    "price_mentioned": "None",
-    "quote": "5 yersws are public and include your account and device info."
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "App crashes, slow for premium price",
-    "price_mentioned": "$14.99/month",
-    "quote": "crashes, slow app for such premium price Still slow"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Too many ads, forced to watch video intro",
-    "price_mentioned": "None",
-    "quote": "used to be good, but it's nothing but ads now."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Aggressive upselling, trial ends quickly",
-    "price_mentioned": "$7.99/month",
-    "quote": "Within minutes I got a message that my trial was over"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "App has become bloatware, too many features",
-    "price_mentioned": "$14.99/year",
-    "quote": "It's become bloatware, and I'm paying for features I don't want"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Too expensive, no new features",
-    "price_mentioned": "None",
-    "quote": "too expensive and no new features"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Too many ads, reduced usage",
-    "price_mentioned": "None",
-    "quote": "Too many advertisements. Even after that Asks for payment for even basic things that were free before."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "One notebook limit for free users is ridiculous",
-    "price_mentioned": "$7.99/month",
-    "quote": "the one notebook limit for free users is just ridiculous"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Latest update is unusable, keeps crashing",
-    "price_mentioned": "None",
-    "quote": "Your latest update is unusable. It keeps crashing."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Obnoxious intro video, too many ads",
-    "price_mentioned": "$7.99/month",
-    "quote": "Even if I were new to your app, at least make this skippable or optional to view"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Price is way too high now",
-    "price_mentioned": "None",
-    "quote": "good app, but the price way too high now."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "if they don't mandate the premium for logging the mobile and pc for the same time means it is best for the user."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Too many ads, will move to another app",
-    "price_mentioned": "None",
-    "quote": "adverts are a complete nightmare now."
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Getting glitchy in free version",
-    "price_mentioned": "None",
-    "quote": "getting glitchy the free version"
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "Expensive subscription, no lock on viewing preference",
-    "price_mentioned": "$14.99/month",
-    "quote": "The only drawback is how expensive the subscription is and on phone the view automatically changes to Landscape when I hold it horizontally"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Phone version corrupts notes if updated on phone",
-    "price_mentioned": "$14.99/month",
-    "quote": "Biggest current gripe is that phone version corrupts notes if any note updates are done on phone"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Crashing constantly, not saving audio notes",
-    "price_mentioned": "None",
-    "quote": "Update 9.25.25: I'm very dissatisfied with the app in general it is crashing constantly"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Overpriced for its functionality",
-    "price_mentioned": "None",
-    "quote": "It has become overpriced for its functionality, and too full of ads"
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "Free trial too limited",
-    "price_mentioned": "None",
-    "quote": "The free trial of 1 notebook and 50 notes is WAY too limited"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Too expensive, no one-time payment option",
-    "price_mentioned": "$900k/year",
-    "quote": "There is a 7-day trial then the yearly payment at the time I write it is 900k per year"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "App is slow on mobiles",
-    "price_mentioned": "None",
-    "quote": "The app is slooooow on mobiles"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Full of ads, hampers usage",
-    "price_mentioned": "None",
-    "quote": "Now full of ads that it hampers the usual usage of the app"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Too expensive for a paid app",
-    "price_mentioned": "None",
-    "quote": "Too expensive and if it works"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
     "quote": "asdfghjkl"
   },
   {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "completely unusable free version that is riddled with ads pushing you to pay for the ridiculously expensive paid version.",
+    "at": "2026-01-10T03:58:22",
+    "score": 2
+  },
+  {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Overpriced, ridiculous price",
-    "price_mentioned": "$900k/year",
-    "quote": "Seriously, do they think I'd pay this kind of money when there's a ton of free alternatives?"
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$129/yr",
+    "quote": "Evernote is reliable, fast, simple, and enjoyable - I happily paid $129/year. But.... now basic app functionality is locked behind $249-$299/yea.",
+    "at": "2026-01-04T20:24:24",
+    "score": 2
   },
   {
     "category": "Performance & Reliability",
-    "specific_issue": "App is slow",
+    "specific_issue": "App Crash",
     "price_mentioned": "None",
-    "quote": "super slow"
+    "quote": "crashes every time I open it",
+    "at": "2026-01-03T18:31:43",
+    "score": 3
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Full of ads, hampers usage",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "Used to be good. Now full of ads that it hampers the usual usage of the app"
+    "quote": "there free app is basically become non-existent",
+    "at": "2026-01-03T05:32:52",
+    "score": 2
   },
   {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "asdfghjkl"
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$249-$299/yr",
+    "quote": "Evernote tells me to take a certain subscription to continue using the app. I comply, thinking I continue with the Evernote plan I had subscribed to all these years.",
+    "at": "2026-01-01T17:47:18",
+    "score": 3
   },
   {
     "category": "Data Loss & Syncing",
-    "specific_issue": "Unable to sign in from laptop",
+    "specific_issue": "Sync Failure",
     "price_mentioned": "None",
-    "quote": "not able yo sign in from laptop"
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "Inverse order of notes when scrolling",
-    "price_mentioned": "None",
-    "quote": "Bug: when many notes (>100?) have the same tag and I scroll the alphabetical (A-Z) list of these, their order changes to inverse (Z-A)"
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "No weekly or monthly agenda option",
-    "price_mentioned": "None",
-    "quote": "Feature request: in the calendar widget of the EN home, would you add an option to see the agenda for the whole week or month?"
+    "quote": "It's a shame because I used to use Evernote for everything.",
+    "at": "2025-12-30T22:13:38",
+    "score": 2
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Advertisements are very disappointing",
+    "specific_issue": "UI Clutter",
     "price_mentioned": "None",
-    "quote": "The advertisement very disappointing Every time open app always appear number one"
+    "quote": "My last review of this app was in 2016 when I enjoyed it. Now, it's too busy with improvements and has lost it's way IMO.",
+    "at": "2025-12-30T20:22:32",
+    "score": 2
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "Slow Loading",
+    "price_mentioned": "None",
+    "quote": "delay. loading, lost its merits over other apps",
+    "at": "2025-12-30T09:10:38",
+    "score": 2
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "oK edited: have been using this app over 10 years but its definitely time to leave this platform. Its become almost unusable.",
+    "at": "2025-12-30T02:00:14",
+    "score": 3
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Limited notes, high sub fee",
-    "price_mentioned": "None",
-    "quote": "I love this app but they have limited the amount of notes you vsn have... The sub fee is way to high"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Free version wouldn't let me create new notebooks until I pay",
-    "price_mentioned": "None",
-    "quote": "the free version wouldn't let me create new notebooks until I pay dor the paid version!"
+    "specific_issue": "Hidden Fees",
+    "price_mentioned": "$299-$249/yr",
+    "quote": "The way the subscription tiers are segmented is a mess.",
+    "at": "2025-12-29T22:35:42",
+    "score": 2
   },
   {
     "category": "Data Loss & Syncing",
-    "specific_issue": "Telling users to pay again, no way to contact support",
+    "specific_issue": "Export Broken",
     "price_mentioned": "None",
-    "quote": "I paid for my subscription and now they're telling me they want me to pay again and there's no way for me to get in touch with them to let them know I already paid"
+    "quote": "please can you provide a way for people to export bulk notes. We're tired of this foolishness.",
+    "at": "2025-12-27T17:57:17",
+    "score": 2
   },
   {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Overly priced, no customer service phone number",
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
     "price_mentioned": "None",
-    "quote": "There is NO customer service phone number to get help. therefore I will probably drop this overly priced app"
+    "quote": "keeps crashing and not responding.",
+    "at": "2025-12-27T14:37:05",
+    "score": 2
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Extremely annoying ads that lock down for a minute",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "had everything I wanted and didn't want too especially the extremely annoying ads that lockdown for a minute."
+    "quote": "Its become almost unusable. Everything is locked behind ads and paywalls",
+    "at": "2025-12-23T16:02:53",
+    "score": 2
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Too expensive, moving on from it now",
-    "price_mentioned": "None",
-    "quote": "good app. got a paid version which was great. then it became a subscription based app. im moving on from it now."
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "Too many options and features",
-    "price_mentioned": "None",
-    "quote": "Evernote used to be easy to use, now it has too many options bells,whistles, whatever"
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$249-$299/yr",
+    "quote": "Wow, every single time I'm prompted to buy a plan.",
+    "at": "2025-12-21T16:13:09",
+    "score": 2
   },
   {
     "category": "Noise",
-    "specific_issue": "Incoherent review",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
-    "quote": "didn't use"
+    "quote": "lucky enough to leave this app long ago",
+    "at": "2025-12-20T13:14:10",
+    "score": 2
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "Freeze on Launch",
+    "price_mentioned": "None",
+    "quote": "Been using this app for years. Last update has screwed with me again.",
+    "at": "2025-12-20T09:33:14",
+    "score": 3
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Too heavy pricing for storing basic notes",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$129/yr",
+    "quote": "I regret having so much useful material collected in Evernote, because the service is actually about seizing on your information and then not letting it go anywhere.",
+    "at": "2025-12-19T15:38:31",
+    "score": 2
+  },
+  {
+    "category": "Missing Features",
+    "specific_issue": "No Offline Mode",
     "price_mentioned": "None",
-    "quote": "Too heavy pricing for storing basic notes"
+    "quote": "This app used to be my go to for scanning important documents. Now it's almost impossible to use.",
+    "at": "2025-12-15T18:18:37",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "Samsung S7+ will no longer supported to write notes by hand in Evernote.",
+    "at": "2025-12-13T01:15:27",
+    "score": 2
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Disappointing update, lost useful widgets",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
+    "quote": "Faster load time. Many pop ups to buy a subscription.",
+    "at": "2025-12-09T20:29:39",
+    "score": 2
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "asdfghjkl",
+    "at": "2025-12-09T00:00:36",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$249-$299/yr",
+    "quote": "I kept pressing unbold and it kept reverting.",
+    "at": "2025-12-06T14:04:02",
+    "score": 2
+  },
+  {
+    "category": "Missing Features",
+    "specific_issue": "No Folders",
+    "price_mentioned": "None",
+    "quote": "Functionally good, but navigating plans is a nightmare.",
+    "at": "2025-12-03T22:20:46",
+    "score": 2
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "How do you update?? App stops and I can't get in",
+    "at": "2025-12-02T07:09:27",
+    "score": 2
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "Annoying prompt of subscription and disturbing one device only mandtray logging out,nothing better than google keep and Microsoft one note combined , uninstalled",
+    "at": "2025-11-29T10:56:25",
+    "score": 2
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "it takes too long to copy to evernote",
+    "at": "2025-11-25T20:50:33",
+    "score": 2
+  },
+  {
+    "category": "Missing Features",
+    "specific_issue": "No Offline Mode",
+    "price_mentioned": "None",
+    "quote": "Change double space line to single when creating a note",
+    "at": "2025-11-25T13:40:35",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "app performance decreasing.",
+    "at": "2025-11-25T01:30:29",
+    "score": 3
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "The app was great at first, but then it kept saying I could only sync one device or buy a subscription.",
+    "at": "2025-11-24T14:45:58",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "The app became bloated by features that anyone even uses.",
+    "at": "2025-11-24T02:38:02",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$150/yr",
+    "quote": "They already basically forced everyone to switch to a paid plan, and now they just announced their automatically switching everyone on my paid plan to a plan that's $150 more expensive a year!",
+    "at": "2025-11-23T22:11:31",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$120/yr",
+    "quote": "I used it for free for years and when they forced me into paying I felt it was fair. This year they're DOUBLING the yearly fee for me to keep THE SAME old notes,",
+    "at": "2025-11-21T07:09:23",
+    "score": 2
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "complicated, non-intuitive UX/UI",
+    "at": "2025-11-19T20:23:13",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "None",
+    "quote": "Unfortunately it's pretty expensive for what I need and the free version is essentially useless now,",
+    "at": "2025-11-18T21:06:52",
+    "score": 2
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "It is constantly shutting down while i am raking notes.",
+    "at": "2025-11-17T19:31:38",
+    "score": 2
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "I’ve had an account with Evernote for many years — some of my notes go back 8–10 years from my student days. I’ve changed several phones since then, and although I don’t have many notes, I was really disappointed with how difficult it is to recover old ones.",
+    "at": "2025-11-17T06:58:54",
+    "score": 3
+  },
+  {
+    "category": "Missing Features",
+    "specific_issue": "No Offline Mode",
+    "price_mentioned": "None",
+    "quote": "The No.1 note software~",
+    "at": "2025-11-14T18:11:32",
+    "score": 3
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "WHAT HAS EN DONE TO THE \"TRANSCRIBE\" FEATURE? The new AI Transcribe being touted as part of version 11 is an absolute mess! A 40-min lecture on MP3, when transcribed, used to give me a nicely formatted document, with paragraph breaks and punctuation where they should be.",
+    "at": "2025-11-11T03:49:22",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "The attachments are read-only. I am not sure I understand the logic, but I do know that it is a remarkably inconvenient.",
+    "at": "2025-11-09T14:24:20",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "£80/yr",
+    "quote": "shame they've ruined the app every time you open a note, the app tries to force you into subscribing and paying £80 a year.",
+    "at": "2025-11-09T10:43:11",
+    "score": 2
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "A notes app should not cost more than Netflix.",
+    "at": "2025-11-06T00:39:27",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "None",
+    "quote": "keeps wanting me to update to the paid version",
+    "at": "2025-11-05T14:07:57",
+    "score": 2
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "The unskippable ad at the beginning of install when you already have a paid account and are just setting up a new device is a wild take.",
+    "at": "2025-11-02T15:53:20",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "I've had this app for many years and it was great early on but now the ads are just far too \"in your face\"",
+    "at": "2025-11-02T03:48:55",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "£14.99/mo",
+    "quote": "shame they've ruined the app every time you open a note, the app tries to force you into subscribing and paying £80 a year.",
+    "at": "2025-10-31T19:04:56",
+    "score": 2
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "Supar service",
+    "at": "2025-10-31T18:59:02",
+    "score": 2
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "I have used this app for many years. I didn't use it enough to pay for it. But now you have to watch everytime you open it.",
+    "at": "2025-10-31T13:37:09",
+    "score": 2
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "sigh. try once, inbox fills up with updates.",
+    "at": "2025-10-29T07:41:22",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "I've had this app for many years and it was great early on but now the ads are just far too \"in your face\"",
+    "at": "2025-10-29T04:00:25",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "None",
+    "quote": "Great x-platform. Not good enough to pay for",
+    "at": "2025-10-25T04:26:14",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$900k/yr",
+    "quote": "There is a 7-day trial then the yearly payment at the time I write it is 900k per year. No one time payment option.",
+    "at": "2025-09-25T15:52:30",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$14.99/mo",
+    "quote": "The ads are unbelievably long for wanting to simply check a simple note.",
+    "at": "2025-09-20T22:19:30",
+    "score": 2
+  },
+  {
+    "category": "Missing Features",
+    "specific_issue": "No Offline Mode",
+    "price_mentioned": "None",
+    "quote": "I love this app but they have limited the amount of notes you vsn have...",
+    "at": "2025-09-20T05:38:06",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$7.99/mo",
+    "quote": "The sub fee is way to high and the recent ads are way too much it would of been 5 if not for the relentless adds",
+    "at": "2025-09-18T17:04:26",
+    "score": 2
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "$14.99/mo",
+    "quote": "The advertisement very disappointing Every time open app always appear number one, dont let us write for a while,",
+    "at": "2025-09-16T19:07:09",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "None",
+    "quote": "Seriously, do they think I'd pay this kind of money when there's a ton of free alternatives? Ridiculous...",
+    "at": "2025-09-14T15:36:37",
+    "score": 2
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "Slow Loading",
+    "price_mentioned": "$7.99/mo",
+    "quote": "The app is slooooow on mobiles.",
+    "at": "2025-09-12T12:36:26",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "None",
+    "quote": "A very powerful application for creating and organising notes. However, the free trial of 1 notebook and 50 notes is WAY too limited.",
+    "at": "2025-09-11T12:40:47",
+    "score": 2
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "$14.99/mo",
+    "quote": "Used to be good. Now full of ads that it hampers the usual usage of the app.",
+    "at": "2025-09-11T10:07:15",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "None",
+    "quote": "I paid for my subscription and now they're telling me they want me to pay again and there's no way for me to get in touch with them to let them know I already paid",
+    "at": "2025-09-09T19:01:17",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Hidden Fees",
+    "price_mentioned": "$14.99/mo",
+    "quote": "Too heavy pricing for storing basic notes",
+    "at": "2025-09-09T11:49:52",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "had everything I wanted and didn't want too especially the extremely annoying ads that lockdown for a minute.",
+    "at": "2025-09-08T19:26:54",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$14.99/mo",
+    "quote": "good app. got a paid version which was great. then it became a subscription based app. im moving on from it now.",
+    "at": "2025-09-08T10:48:35",
+    "score": 2
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "Update 9.25.25: I'm very dissatisfied with the app in general it is crashing constantly not saving audio notes stripping record of multiple important discussions and life experiences.",
+    "at": "2025-09-08T09:10:58",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$14.99/mo",
+    "quote": "I've used Evernote for many years. I like my Evernote windows to start in the same order as they were.",
+    "at": "2025-09-07T19:02:25",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "$7.99/mo",
+    "quote": "Disappointing update, lost useful widgets that were main reason I used the app.",
+    "at": "2025-09-07T02:52:20",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "None",
+    "quote": "The free version wouldn't let me create new notebooks until I pay dor the paid version!",
+    "at": "2025-09-06T18:38:10",
+    "score": 2
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "(edit - Finally improving. Now 3 stars)",
+    "at": "2025-09-06T17:44:58",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$14.99/mo",
+    "quote": "Too expensive and if it works",
+    "at": "2025-09-06T08:01:51",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "Slow Loading",
+    "price_mentioned": "None",
+    "quote": "super slow",
+    "at": "2025-09-06T04:19:55",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$14.99/mo",
+    "quote": "I love this app but they have limited the amount of notes you vsn have...",
+    "at": "2025-09-05T04:46:40",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "$7.99/mo",
+    "quote": "There is NO customer service phone number to get help.",
+    "at": "2025-09-04T10:52:16",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "None",
+    "quote": "had everything I wanted and didn't want too especially the extremely annoying ads that lockdown for a minute.",
+    "at": "2025-09-04T02:34:37",
+    "score": 3
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "didn't use",
+    "at": "2025-09-03T16:50:52",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$14.99/mo",
+    "quote": "(edit - Finally improving. Now 3 stars)",
+    "at": "2025-09-01T19:29:02",
+    "score": 2
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "Update 9.25.25: I'm very dissatisfied with the app in general it is crashing constantly not saving audio notes stripping record of multiple important discussions and life experiences."
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$14.99/mo",
+    "quote": "Evernote used to be easy to use, now it has too many options bells,whistles, whatever,"
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "$7.99/mo",
     "quote": "Disappointing update, lost useful widgets that were main reason I used the app."
   },
   {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Can't retrieve existing notes due to storage limit",
-    "price_mentioned": "None",
-    "quote": "I am unable to retrieve my existing notes because I have reached my limit"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Inserts ads into the app",
-    "price_mentioned": "None",
-    "quote": "Now that Evernote has given in and is inserting ads into the app"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Recently asked to upgrade or subscribe",
-    "price_mentioned": "None",
-    "quote": "recently thought I would get asked every time to upgrade or subscribe"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Pushy and annoying, with pop-up ads",
-    "price_mentioned": "None",
-    "quote": "I don't normally leave reviews but this app is genuinely so annoying and pushy"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Lost whole notes, buggy editor, and loud ads",
-    "price_mentioned": "None",
-    "quote": "This used to be useful, but it has become unreliable as new features are added"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Not free anymore, expensive for a mobile app",
-    "price_mentioned": "None",
-    "quote": "But it's not free anymore; quite expensive for a mobile app"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Constantly losing recording when closing",
-    "price_mentioned": "None",
-    "quote": "constant losing recording when closing"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Becoming too expensive for features available in other apps",
-    "price_mentioned": "None",
-    "quote": "becoming too expensive for features that are available in other applications"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Slow and no longer easy for note taking",
-    "price_mentioned": "None",
-    "quote": "It used to be great, but now they try to do everything which makes it slow"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Notes are soooo slow to load",
-    "price_mentioned": "None",
-    "quote": "Notes are soooo slow to load"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Constant ads for subscribing, deceitful",
-    "price_mentioned": "None",
-    "quote": "You can't do much because of the ads for subscribing are constant"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Price hikes have been ridiculous and manipulative",
-    "price_mentioned": "$10",
-    "quote": "The price hikes have been ridiculous and manipulative"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Spamming with in-app advertising, couldn't click away",
-    "price_mentioned": "None",
-    "quote": "Been a user for years, but is evernote now spamming us with in app advertising"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "No longer a quality product due to self-promotion and security",
-    "price_mentioned": "None",
-    "quote": "No longer a quality product. Full of self promotion with too much security for what it is"
-  },
-  {
     "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "tons of issues."
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Repeat problems with accepting password",
-    "price_mentioned": "None",
-    "quote": "repeat problems with Evernote excepting my password"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "So Many ,,New download ,, Still can not OPEN,, 10 DAYS ,,NO RESPONSE ,, MY 8 YEARS, ASAP ,, FIX IT,, MUST WORK NOW,,, ASAP ASAP"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Want to charge over $125 a year for a note-taking app",
-    "price_mentioned": "$125/year",
-    "quote": "used to be a free wop, but now they want to charge over $125 a year for a note-taking app"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Currently very buggy and slow",
-    "price_mentioned": "None",
-    "quote": "Changing rating to 2. It is currently very buggy and so slow"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Pestered to subscribe, ads for subscribing are constant",
-    "price_mentioned": "None",
-    "quote": "Can't do much without being pestered to subscribe."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "hate they trying to do like Microsoft. force to see their ads and other things"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Notes are hijacked by AI, deleting things",
-    "price_mentioned": "None",
-    "quote": "I cant reach customer service from the app, so if Evernote humans read these reviews, please contact me"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Constant ads for subscribing, deceitful",
-    "price_mentioned": "None",
-    "quote": "You can't do much because of the ads for subscribing are constant, pop up quick, and it's deceitful"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Why I can't use anymore after more than 10 years",
-    "price_mentioned": "None",
-    "quote": "why I can't use anymore after more then 10year I use to save many in this app"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "good program"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
     "quote": "asdfghjkl"
   },
   {
-    "category": "Performance & Reliability",
-    "specific_issue": "App crashes after login",
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
     "price_mentioned": "None",
-    "quote": "Android app is really buggy for a premium app."
+    "quote": "I am unable to retrieve my existing notes because I have reached my limit.",
+    "at": "2025-08-07T22:31:22",
+    "score": 2
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Obnoxious intrusive ads",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "Someone recommended this app because it restored your notes when you get a new phone however the ads have gotten far too obnoxious."
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "Limited ways to organize notes",
-    "price_mentioned": "None",
-    "quote": "Great for holding lots of info, but wish it had more ways to organize notes/ stacks more like windows folders so notes could be categorized further."
+    "quote": "Now that Evernote has given in and is inserting ads into the app, it has become very annoying.",
+    "at": "2025-08-07T20:35:51",
+    "score": 2
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription prices too high",
-    "price_mentioned": "$15/month",
-    "quote": "Evernote is a great tool, and it’s organization and editing options are stellar. However, its insistence on subscribing (at a whopping $15/month) just to be able to sync between as few as TWO devices is archaic for modern apps."
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "was a great app, had been using it for years. recently thought I would get asked every time to upgrade or subscribe.",
+    "at": "2025-08-06T19:20:30",
+    "score": 2
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Pushed to purchase paid account",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "Pushed to purchase a paid account to another level. Introduced ads and AI bloat to fill up storage to get you to upgrade."
+    "quote": "I don't normally leave reviews but this app is genuinely so annoying and pushy I can't stand it no I don't want to try the upgraded version for free leave me alone!",
+    "at": "2025-08-05T17:20:43",
+    "score": 2
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "This used to be useful, but it has become unreliable as new features are added.",
+    "at": "2025-08-01T16:41:40",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$125/yr",
+    "quote": "used to be a free wop, but now they want to charge over $125 a year for a note-taking app.",
+    "at": "2025-07-31T08:42:29",
+    "score": 2
   },
   {
     "category": "Data Loss & Syncing",
-    "specific_issue": "Sync feature should be free",
+    "specific_issue": "Sync Failure",
     "price_mentioned": "None",
-    "quote": "atleast sync feature should be free, like what the most generic feature is paid"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Obnoxious intrusive ads",
-    "price_mentioned": "None",
-    "quote": "Decent app, Horrible ADS!!! It outright displays ads on launch featuring pornstars and 3D waifu character apps."
+    "quote": "constant losing recording when closing.",
+    "at": "2025-07-27T18:27:14",
+    "score": 3
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription prices too high",
-    "price_mentioned": "$15/month",
-    "quote": "Evernote shld have rewarded loyal customers with a discounted subscription. Will likely cancel and move to other note taking apps."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Obnoxious intrusive ads",
-    "price_mentioned": "None",
-    "quote": "It also became increasingly buggy and the pop up ads to upgrade are incessant."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription prices too high",
-    "price_mentioned": "$15/month",
-    "quote": "INSANE SUBSCRIPTION PRICES NOW & YOU CANNOT USE IT FOR FREE ANY LONGER IF YOU'RE NOT A NEW USER W NO NOTES ALREADY!"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Obnoxious intrusive ads",
-    "price_mentioned": "None",
-    "quote": "Every time you open the app it immediately overtakes your screen with a loud excessively long ad for some other app or game."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription prices too high",
-    "price_mentioned": "$15/month",
-    "quote": "It was great to begin with and that is why I decided to subscribe from Basic (free) to Personal (paid). The Evernote got GREEDY and increased the subscription A LOT!"
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Obnoxious intrusive ads",
-    "price_mentioned": "None",
-    "quote": "You never know what the ad will be and it's really embarrassing if you're around other people."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription prices too high",
-    "price_mentioned": "$15/month",
-    "quote": "I used this app for years, functional was just fine, even paid for a subscription for a while, but the cost became more than what I actually needed it for."
-  },
-  {
-    "category": "Bloatware & Bad UX",
-    "specific_issue": "Obnoxious intrusive ads",
-    "price_mentioned": "None",
-    "quote": "I used to love this app. Ever since they started requiring payment, it has gotten increasingly worse."
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$14.99/mo",
+    "quote": "becoming too expensive for features that are available in other applications which is disappointing.",
+    "at": "2025-07-24T18:35:16",
+    "score": 2
   },
   {
     "category": "Performance & Reliability",
-    "specific_issue": "App crashes after login",
+    "specific_issue": "Slow Loading",
     "price_mentioned": "None",
-    "quote": "The webclipper extension to get it to work."
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "Limited ways to organize notes",
-    "price_mentioned": "None",
-    "quote": "I have found other note apps more useful in the past few years."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription prices too high",
-    "price_mentioned": "$15/month",
-    "quote": "Removing free note taking options and putting it behind a pay wall without adding any new features has left everyone wanting to use the app less and less"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "App crashes after login",
-    "price_mentioned": "None",
-    "quote": "lag when loading notes/notebook"
+    "quote": "Evernote is a good platform. It used to be great, but now they try to do everything which makes it slow and no longer easy for note taking.",
+    "at": "2025-07-24T11:39:57",
+    "score": 3
   },
   {
     "category": "Data Loss & Syncing",
-    "specific_issue": "Sync feature should be free",
+    "specific_issue": "Sync Failure",
     "price_mentioned": "None",
-    "quote": "works only on one devise unless you pay."
+    "quote": "Great functionality when it works but non-existent support.",
+    "at": "2025-07-22T18:05:52",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$10/mo",
+    "quote": "The price hikes have been ridiculous and manipulative.",
+    "at": "2025-07-22T05:37:01",
+    "score": 2
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Obnoxious intrusive ads",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "The service was bad, but now we've hit rock bottom — it just got even worse"
+    "quote": "Been a user for years, but is evernote now spamming us with in app advertising ?",
+    "at": "2025-07-21T15:45:46",
+    "score": 2
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription prices too high",
-    "price_mentioned": "$15/month",
-    "quote": "I am 82 and can't play games. put it back"
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$14.99/mo",
+    "quote": "tons of issues.",
+    "at": "2025-07-20T02:40:16",
+    "score": 2
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "repeat problems with Evernote excepting my password.",
+    "at": "2025-07-18T20:40:38",
+    "score": 2
   },
   {
     "category": "Performance & Reliability",
-    "specific_issue": "Windows version refuses to start, web version gives grief",
+    "specific_issue": "App Crash",
     "price_mentioned": "None",
-    "quote": "using since 2011. android still works well."
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "No 'undo' or 'back' function",
-    "price_mentioned": "None",
-    "quote": "Like the interface, except that there's no"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Constant issues with font sizes and notes not loading",
-    "price_mentioned": "None",
-    "quote": "Ok when it works, constant issues from inconsistent"
+    "quote": "So Many ,,New download ,, Still can not OPEN,, 10 DAYS ,,NO RESPONSE ,, MY 8 YEARS, ASAP ,, FIX IT,, MUST WORK NOW,,, ASAP ASAP",
+    "at": "2025-07-18T02:35:11",
+    "score": 2
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Too many request to purchase apps",
-    "price_mentioned": "None",
-    "quote": "Too many request to purchase apps"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Basic features require premium account",
-    "price_mentioned": "$7.99/month",
-    "quote": "Was a good product..Now you have to pay for what is basic and free on other apps..."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "2021 Crashes crashes crashes, 😍 2025 App has improved and gotten me lulled into regular use and aha -> April, new game - unable to save notebooks, or pages, at the whim of the app.😭and unable to figure out SUPPORT 😍"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "App is very slow and laggy",
-    "price_mentioned": "None",
-    "quote": "good notes app but veryyy slow."
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$125/yr",
+    "quote": "used to be a free wop, but now they want to charge over $125 a year for a note-taking app.",
+    "at": "2025-07-16T13:08:15",
+    "score": 2
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Continual updates are a royal pain",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "great app but the continual updates are a royal pain."
+    "quote": "Changing rating to 2. It is currently very buggy and so slow, even to open a blank! note.",
+    "at": "2025-07-16T03:00:56",
+    "score": 2
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Continuous notification for upgrading to premium account is irritating",
-    "price_mentioned": "None",
-    "quote": "The app is good but Evernotes continous notification for upgrading to premium account is very irritating and i switched to google notes because of that alone."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "I tried to download it I'm pretty sure it's an okay app to try out but I just don't have my information to pay for it online and I can't really afford it"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Paid subscription does not prevent data loss or corruption",
-    "price_mentioned": "$200/year",
-    "quote": "I am am using a fully paid subscription for several years now and used to love this app."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Request for monthly upgrade plans and basic plan",
-    "price_mentioned": "None",
-    "quote": "can you plz include monthly upgrade plans plus more basic plan considering low usage"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "App constantly freezes and cursor loses position",
-    "price_mentioned": "None",
-    "quote": "the app is constantly getting frozen, and often does not allow me to type fast enough on it."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "Restored back to 3 stars as it is now allowing me to make new notes on the free plan."
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "App is slow in mobile",
-    "price_mentioned": "None",
-    "quote": "slow in mobile"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Cannot open links to other apps or browser",
-    "price_mentioned": "None",
-    "quote": "I can't open links to other apps or browser, What should I do? is there a workaround? when will this be fixed?"
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "The program has been updated and upgraded, 😍"
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$7.99/mo",
+    "quote": "Can't do much without being pestered to subscribe.",
+    "at": "2025-07-15T04:42:40",
+    "score": 3
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "App is difficult to navigate",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "the app is fantastic just need to made easier to navigate"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Too many updates that break functionality",
-    "price_mentioned": "None",
-    "quote": "Too many updates that often break functionality."
+    "quote": "hate they trying to do like Microsoft. force to see their ads and other things.",
+    "at": "2025-07-15T03:39:11",
+    "score": 2
   },
   {
     "category": "Data Loss & Syncing",
-    "specific_issue": "Sync issues and data loss when tapping 'undo changes'",
+    "specific_issue": "Sync Failure",
     "price_mentioned": "None",
-    "quote": "Update It's April 2025 (3 years later) There have been improvements and I am glad for those. I'm still experiencing issues."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "they ruined it"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Free plan has a note cap that prevents new notes from being created",
-    "price_mentioned": "None",
-    "quote": "Works well enough for storing temporary notes. Once you hit the free 50 note cap, even if you delete some stuff it won't let you make any more unless you pay."
-  },
-  {
-    "category": "Noise",
-    "specific_issue": "Incoherent review",
-    "price_mentioned": "None",
-    "quote": "ok good"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "App is not smooth at all",
-    "price_mentioned": "None",
-    "quote": "app is not smooth at all."
+    "quote": "Been a loyal customer for 8+ years, but I have finally had enough. I cant reach customer service from the app, so if Evernote humans read these reviews, please contact me.",
+    "at": "2025-07-14T21:39:25",
+    "score": 3
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "Glitches with sort order, numbering, and search function",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "The overall functionality is good. the glitches though are super frustrating."
+    "quote": "You can't do much because of the ads for subscribing are constant, pop up quick, and it's deceitful.",
+    "at": "2025-07-14T18:30:03",
+    "score": 2
   },
   {
-    "category": "Missing Features",
-    "specific_issue": "Can't search Calendar events without note linked",
-    "price_mentioned": "None",
-    "quote": "I can't search a Calendar event without a note linked to it"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "Slow and unresponsive",
-    "price_mentioned": "None",
-    "quote": "slow and unresponsive"
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$14.99/mo",
+    "quote": "why I can't use anymore after more then 10year I use to save many in this app.",
+    "at": "2025-07-12T18:27:17",
+    "score": 3
   },
   {
     "category": "Noise",
-    "specific_issue": "Incoherent review",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
-    "quote": "Like a fine wine, only gets better with time!"
+    "quote": "good program",
+    "at": "2025-07-11T18:35:46",
+    "score": 3
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription too expensive",
-    "price_mentioned": "$10 / mo",
-    "quote": "If this goes over $10 / mo next year, I'm out"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Reached free version limit",
-    "price_mentioned": "None",
-    "quote": "I have 1 notebook, 15 notes in that, and my phone is the only thing linked"
-  },
-  {
-    "category": "Performance & Reliability",
-    "specific_issue": "App crashes during presentation",
-    "price_mentioned": "None",
-    "quote": "it keeps crashing during my talk and starting again"
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$14.99/mo",
+    "quote": "becoming too expensive for features that are available in other applications which is disappointing.",
+    "at": "2025-07-11T17:51:36",
+    "score": 3
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Premium price too high",
-    "price_mentioned": "$7.99/month",
-    "quote": "the fact that premium has almost doubled this year"
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$49.99/yr",
+    "quote": "Woke up today to a price increase notice, going from 49.99 a year to 120 a year!",
+    "at": "2025-06-10T00:01:38",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$120/yr",
+    "quote": "going from 49.99 a year to 120 a year!",
+    "at": "2025-06-08T05:19:13",
+    "score": 2
+  },
+  {
+    "category": "Missing Features",
+    "specific_issue": "No Offline Mode",
+    "price_mentioned": "None",
+    "quote": "What's the use of this app, if you're out shopping or work etc with your cell phone and need to add a note to your notebook.",
+    "at": "2025-06-08T04:49:39",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$7.99/mo",
+    "quote": "I couldn't get that page to go away to look at my things. I had to buy a month's membership so I could get to, and copy my stuff to transfer it somewhere else,",
+    "at": "2025-06-07T20:02:09",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$14.99/mo",
+    "quote": "I have been using this app for over 10 years. Woke up today to a price increase notice, going from 49.99 a year to 120 a year!",
+    "at": "2025-06-05T14:47:08",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Hidden Fees",
+    "price_mentioned": "$14.99/mo",
+    "quote": "Was not told in the description of the app, that ONLY 1 device is For Free.",
+    "at": "2025-06-05T10:35:36",
+    "score": 2
   },
   {
     "category": "Performance & Reliability",
-    "specific_issue": "Opening a note is slow",
+    "specific_issue": "App Crash",
     "price_mentioned": "None",
-    "quote": "Why is opening a note slow?"
+    "quote": "Unfortunately had to leave a review to get some attention to this matter. I have tried using the app for over 14 days now.",
+    "at": "2025-06-03T13:48:46",
+    "score": 3
   },
   {
     "category": "Bloatware & Bad UX",
-    "specific_issue": "App forces screen rotation",
+    "specific_issue": "Forced Ads",
     "price_mentioned": "None",
-    "quote": "Evernote somehow is able to bypass the settings on my phone and it makes typing difficult"
+    "quote": "used to love this App but now, every time I open a note I get add popups...",
+    "at": "2025-06-02T02:49:22",
+    "score": 2
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Way too expensive",
-    "price_mentioned": "None",
-    "quote": "Way too goddamn expensive"
-  },
-  {
-    "category": "Data Loss & Syncing",
-    "specific_issue": "Can't recharge payment",
-    "price_mentioned": "None",
-    "quote": "I can't recharge payment for next.. pls help"
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$7.99/mo",
+    "quote": "I couldn't even access the menus, let alone notes.",
+    "at": "2025-06-01T11:27:06",
+    "score": 3
   },
   {
     "category": "Performance & Reliability",
-    "specific_issue": "Randomly loses updates",
+    "specific_issue": "Slow Loading",
     "price_mentioned": "None",
-    "quote": "depending upon what device I'm using and some random unknown circumstances"
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "Technical glitches with copy and paste",
-    "price_mentioned": "None",
-    "quote": "some technical glitches with copy and paste"
+    "quote": "The new app launches slower6 and appears to be kicked out of memory more quickly,",
+    "at": "2025-05-29T17:05:41",
+    "score": 3
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Semi-free version has ads",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$9.99",
+    "quote": "limitations of free account are too limiting and difficult to navigate.",
+    "at": "2025-05-29T14:09:40",
+    "score": 2
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
     "price_mentioned": "None",
-    "quote": "Under new management, the semi-free version of Evernote has ads"
+    "quote": "crashes every time I open it",
+    "at": "2025-05-28T15:38:11",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$120/yr",
+    "quote": "I have been using Evernote since 2017 and loved how reliable and user-friendly it was.",
+    "at": "2025-05-28T13:05:55",
+    "score": 2
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "Very often get redirected to other sites, and it is difficult to get back to Evernote.",
+    "at": "2025-05-27T18:18:42",
+    "score": 2
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "I couldn't even access the menus, let alone notes.",
+    "at": "2025-05-27T15:27:51",
+    "score": 2
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$120/yr",
+    "quote": "I used to consider this 5 stars 13 years ago, but I no longer care to use this platform based on how it is monetized.",
+    "at": "2025-05-27T12:25:09",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "used to love this App but now, every time I open a note I get add popups...",
+    "at": "2025-05-27T01:01:35",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$7.99/mo",
+    "quote": "I have been using Evernote for a few years now.",
+    "at": "2025-05-26T02:56:15",
+    "score": 2
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "Hello. The app logged me out on its own and is not allowing me to log back in.",
+    "at": "2025-05-26T01:33:48",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$14.99/mo",
+    "quote": "I have been using this for years... until I found it has to pay for creating a notes..",
+    "at": "2025-05-25T19:42:16",
+    "score": 2
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "Very well designed app, but if you don't pay, very intrusive with monetization.",
+    "at": "2025-05-25T18:27:20",
+    "score": 2
   },
   {
     "category": "Noise",
-    "specific_issue": "Incoherent review",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
-    "quote": "It used to be my go to note app, but not anymore! All that's important to them now is your money."
+    "quote": "asdfghjkl",
+    "at": "2025-05-24T07:16:34",
+    "score": 2
   },
   {
     "category": "Pricing & Paywalls",
-    "specific_issue": "Price hike disappointing",
-    "price_mentioned": "$10.58 a month",
-    "quote": "This price increase is not only exorbitant, it is insulting"
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "Sketch tool doesn't work",
-    "price_mentioned": "None",
-    "quote": "sketch doesn't work when trying to write."
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Subscription pop-ups annoying",
-    "price_mentioned": "None",
-    "quote": "Everytime I open the app, I get overwhelmed with the subscription pop-ups"
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "Sketch tool broken for a year",
-    "price_mentioned": "None",
-    "quote": "It's been broken for a year, with no announcements on why"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Pricey subscription",
-    "price_mentioned": "$10 / mo",
-    "quote": "There's a pricey subscription to pay if you use 50 notes or more"
-  },
-  {
-    "category": "Missing Features",
-    "specific_issue": "Can't create tags when web clipping",
-    "price_mentioned": "None",
-    "quote": "Still can't create tags when web clipping though"
-  },
-  {
-    "category": "Pricing & Paywalls",
-    "specific_issue": "Really expensive",
-    "price_mentioned": "None",
-    "quote": "really expensive, put your notes on Word"
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$9.99",
+    "quote": "I used this app for years, but quit because the subscription price is excessive.",
+    "at": "2025-05-24T01:09:27",
+    "score": 2
   },
   {
     "category": "Noise",
-    "specific_issue": "Incoherent review",
+    "specific_issue": "Incoherent",
     "price_mentioned": "None",
-    "quote": "It's a useful app with a friendly user interface. But I can't search a Calendar event without a note linked to it."
+    "quote": "Can you please fix the app??",
+    "at": "2025-05-23T19:00:08",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "$9.99",
+    "quote": "Too Many Technical Issues Daily I'm dealing with technical issues left and right.",
+    "at": "2025-05-20T09:10:26",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "it was decent until every open app started asking for upgrade (money) and finally decided to uninstall it."
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$14.99/mo",
+    "quote": "Very well designed app, but if you don't pay, very intrusive with monetization."
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "ive been using evernote for awhile for simple notes and tasks and its great."
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "2021 Crashes crashes crashes,",
+    "at": "2025-05-20T02:46:52",
+    "score": 3
+  },
+  {
+    "category": "Missing Features",
+    "specific_issue": "No Undo",
+    "price_mentioned": "None",
+    "quote": "Like the interface, except that there's no \"undo\" or \"back\" function.",
+    "at": "2025-05-15T08:08:53",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "Slow Loading",
+    "price_mentioned": "None",
+    "quote": "good notes app but veryyy slow.",
+    "at": "2025-05-10T11:38:11",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "Too many request to purchase apps",
+    "at": "2025-05-04T15:36:07",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$7.99/mo",
+    "quote": "Was a good product..Now you have to pay for what is basic and free on other apps...been on here for years now may just delete app and use google",
+    "at": "2025-05-04T03:36:03",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "2025 App has improved and gotten me lulled into regular use and aha -> April, new game - unable to save notebooks, or pages, at the whim of the app.",
+    "at": "2025-05-01T01:07:21",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "Slow Loading",
+    "price_mentioned": "None",
+    "quote": "good notes app but veryyy slow. makes it nearly unusable if you're trying to add like, organisation.",
+    "at": "2025-04-27T01:46:12",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Update",
+    "price_mentioned": "None",
+    "quote": "great app but the continual updates are a royal pain.",
+    "at": "2025-04-26T04:57:18",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Subscription Required",
+    "price_mentioned": "$7.99/mo",
+    "quote": "The app is good but Evernotes continous notification for upgrading to premium account is very irritating and i switched to google notes because of that alone.",
+    "at": "2025-04-25T12:19:09",
+    "score": 3
+  },
+  {
+    "category": "Data Loss & Syncing",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "I tried to download it I'm pretty sure it's an okay app to try out but I just don't have my information to pay for it online and I can't really afford it",
+    "at": "2025-04-20T13:49:44",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$200/yr",
+    "quote": "I am am using a fully paid subscription for several years now and used to love this app. Many of my old critical documents, etc so longer show up, or are corrupted.",
+    "at": "2025-04-17T18:59:59",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "None",
+    "quote": "can you plz include monthly upgrade plans plus more basic plan considering low usage",
+    "at": "2025-04-17T09:50:57",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "the app is constantly getting frozen, and often does not allow me to type fast enough on it.",
+    "at": "2025-04-17T07:05:06",
+    "score": 3
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "they ruined it",
+    "at": "2025-04-15T07:59:46",
+    "score": 3
+  },
+  {
+    "category": "Missing Features",
+    "specific_issue": "No Offline Mode",
+    "price_mentioned": "None",
+    "quote": "Works well enough for storing temporary notes. Once you hit the free 50 note cap, even if you delete some stuff it won't let you make any more unless you pay.",
+    "at": "2025-04-14T18:05:17",
+    "score": 3
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "ok good",
+    "at": "2025-04-11T22:44:43",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "Slow Loading",
+    "price_mentioned": "None",
+    "quote": "app is not smooth at all.",
+    "at": "2025-04-11T14:12:38",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "UI Clutter",
+    "price_mentioned": "None",
+    "quote": "The overall functionality is good. the glitches though are super frustrating. Constantly loses the sort order. the numbering goes off. the search function glitches.. the task bar disappears.",
+    "at": "2025-04-10T10:23:19",
+    "score": 3
+  },
+  {
+    "category": "Missing Features",
+    "specific_issue": "No Search",
+    "price_mentioned": "None",
+    "quote": "But I can't search a Calendar event without a note linked to it.",
+    "at": "2025-03-20T17:34:26",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "Slow Loading",
+    "price_mentioned": "None",
+    "quote": "slow and unresponsive",
+    "at": "2025-03-19T22:54:11",
+    "score": 3
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "Like a fine wine, only gets better with time!",
+    "at": "2025-03-15T13:29:16",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$10/mo",
+    "quote": "the subscription increased by more than double the special rate I had received in 2024",
+    "at": "2025-03-14T21:12:33",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Free Tier Limited",
+    "price_mentioned": "None",
+    "quote": "Usually I love this app. But lately I can't use it because is says I've reached my limit of the free version.",
+    "at": "2025-03-02T18:09:03",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "App Crash",
+    "price_mentioned": "None",
+    "quote": "I use this app to preach, but it keeps crashing during my talk and starting again",
+    "at": "2025-02-25T22:03:53",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$10/mo",
+    "quote": "the fact that premium has almost doubled this year",
+    "at": "2025-02-21T01:47:02",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "Slow Loading",
+    "price_mentioned": "None",
+    "quote": "Why is opening a note slow?",
+    "at": "2025-02-20T04:33:14",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "Under new management, the semi-free version of Evernote has ads and requests to join the paid side",
+    "at": "2025-02-19T22:17:52",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$10/mo",
+    "quote": "With this hike in price, a disappointment",
+    "at": "2025-02-15T18:46:47",
+    "score": 3
+  },
+  {
+    "category": "Performance & Reliability",
+    "specific_issue": "Sync Failure",
+    "price_mentioned": "None",
+    "quote": "dysfunctional syncing",
+    "at": "2025-02-15T16:40:28",
+    "score": 3
+  },
+  {
+    "category": "Missing Features",
+    "specific_issue": "No Sketch",
+    "price_mentioned": "None",
+    "quote": "sketch doesn't work when trying to write.",
+    "at": "2025-02-13T23:19:43",
+    "score": 3
+  },
+  {
+    "category": "Bloatware & Bad UX",
+    "specific_issue": "Forced Ads",
+    "price_mentioned": "None",
+    "quote": "Everytime I open the app, I get overwhelmed with the subscription pop-ups",
+    "at": "2025-02-08T11:42:50",
+    "score": 3
+  },
+  {
+    "category": "Missing Features",
+    "specific_issue": "No Sketch",
+    "price_mentioned": "None",
+    "quote": "A beautiful little noting app, but broken sketch tool.",
+    "at": "2025-02-06T15:48:26",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$10/mo",
+    "quote": "the price increase is not only exorbitant, it is insulting",
+    "at": "2025-02-02T14:07:41",
+    "score": 3
+  },
+  {
+    "category": "Missing Features",
+    "specific_issue": "No Tags",
+    "price_mentioned": "None",
+    "quote": "Still can't create tags when web clipping though.",
+    "at": "2025-02-01T19:53:51",
+    "score": 3
+  },
+  {
+    "category": "Noise",
+    "specific_issue": "Incoherent",
+    "price_mentioned": "None",
+    "quote": "really expensive, put your notes on Word",
+    "at": "2025-02-01T04:53:26",
+    "score": 3
+  },
+  {
+    "category": "Pricing & Paywalls",
+    "specific_issue": "Price Hike",
+    "price_mentioned": "$10.58/mo",
+    "quote": "This price increase is not only exorbitant, it is insulting",
+    "at": "2025-01-29T08:35:38",
+    "score": 3
   }
 ]

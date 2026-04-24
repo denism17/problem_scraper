@@ -1,0 +1,209 @@
+"""
+generate_roadmap.py — Generates a developer-ready roadmap.md from AI analysis.
+
+Reads ai_analysis.json, filters strictly for "Missing Features" category,
+ranks the standardized issue tags by frequency, and writes a clean
+markdown roadmap suitable for a GitHub repository.
+
+Usage:
+    python3 generate_roadmap.py
+"""
+
+import json
+import os
+import sys
+from collections import Counter
+from datetime import datetime
+
+from src.config.settings import PROCESSED_DIR, PROCESSED_FILENAME
+from src.utils.logger import get_logger
+
+logger = get_logger()
+
+ROADMAP_OUTPUT = "roadmap.md"
+
+
+def _load_missing_features() -> list[dict]:
+    """Load analysis data and filter to 'Missing Features' only.
+
+    Returns:
+        List of classified entries with category == 'Missing Features'.
+
+    Raises:
+        FileNotFoundError: If ai_analysis.json does not exist.
+    """
+    filepath = os.path.join(PROCESSED_DIR, PROCESSED_FILENAME)
+
+    if not os.path.exists(filepath):
+        raise FileNotFoundError(
+            f"Analysis file not found: {filepath}. "
+            "Run 'python3 analyze.py' first."
+        )
+
+    with open(filepath, "r", encoding="utf-8") as fh:
+        data = json.load(fh)
+
+    missing = [
+        entry for entry in data
+        if entry.get("category") == "Missing Features"
+    ]
+
+    logger.info(
+        "Loaded %d entries, %d are 'Missing Features'.",
+        len(data), len(missing),
+    )
+    return missing
+
+
+def _rank_by_frequency(entries: list[dict]) -> list[tuple[str, int]]:
+    """Rank standardized issue tags by how often they appear.
+
+    Args:
+        entries: List of 'Missing Features' classified entries.
+
+    Returns:
+        Sorted list of (tag, count) tuples, most frequent first.
+    """
+    tags = [entry.get("specific_issue", "Unknown") for entry in entries]
+    return Counter(tags).most_common()
+
+
+def _collect_quotes(entries: list[dict], tag: str, max_quotes: int = 3) -> list[str]:
+    """Collect sample quotes for a specific issue tag.
+
+    Args:
+        entries:    All 'Missing Features' entries.
+        tag:        The specific_issue tag to match.
+        max_quotes: Maximum quotes to include.
+
+    Returns:
+        List of verbatim quote strings.
+    """
+    quotes = [
+        entry["quote"]
+        for entry in entries
+        if entry.get("specific_issue") == tag and entry.get("quote")
+    ]
+    return quotes[:max_quotes]
+
+
+def _generate_markdown(
+    ranked: list[tuple[str, int]],
+    entries: list[dict],
+    total_reviews: int,
+) -> str:
+    """Build the roadmap markdown content.
+
+    Args:
+        ranked:        Sorted (tag, count) tuples.
+        entries:       All 'Missing Features' entries.
+        total_reviews: Total classified reviews (for percentages).
+
+    Returns:
+        A complete markdown string ready to write.
+    """
+    now = datetime.now().strftime("%Y-%m-%d")
+
+    lines = [
+        "# 🗺️ Feature Roadmap — Based on User Complaints",
+        "",
+        f"> Auto-generated on {now} from {total_reviews} classified Google Play reviews.",
+        ">",
+        f"> **{len(entries)}** reviews specifically request missing features.",
+        "",
+        "---",
+        "",
+        "## Priority Ranking (by user demand)",
+        "",
+        "| Rank | Feature Request | Mentions | % of Missing Features |",
+        "|------|----------------|----------|----------------------|",
+    ]
+
+    for rank, (tag, count) in enumerate(ranked, 1):
+        pct = round(count / len(entries) * 100, 1) if entries else 0
+        bar = "█" * int(pct / 5) + "░" * (20 - int(pct / 5))
+        lines.append(f"| {rank} | **{tag}** | {count} | {pct}% `{bar}` |")
+
+    lines.extend(["", "---", ""])
+
+    # Detailed sections per feature
+    lines.append("## Detailed Breakdown")
+    lines.append("")
+
+    for rank, (tag, count) in enumerate(ranked, 1):
+        pct = round(count / len(entries) * 100, 1) if entries else 0
+        quotes = _collect_quotes(entries, tag)
+
+        lines.append(f"### {rank}. {tag}")
+        lines.append(f"- **Mentions:** {count} ({pct}%)")
+        lines.append(f"- **Priority:** {'🔴 Critical' if pct > 20 else '🟡 High' if pct > 10 else '🟢 Normal'}")
+        lines.append("")
+
+        if quotes:
+            lines.append("**User quotes:**")
+            for q in quotes:
+                lines.append(f'> "{q}"')
+            lines.append("")
+
+        lines.append("---")
+        lines.append("")
+
+    # Footer
+    lines.extend([
+        "## How to Use This Roadmap",
+        "",
+        "1. Features are ranked by raw user demand from Google Play reviews.",
+        "2. 🔴 Critical = >20% of all feature requests mention this.",
+        "3. 🟡 High = >10% of feature requests.",
+        "4. 🟢 Normal = <10% of feature requests.",
+        "5. Use the quotes to understand the user's exact pain point.",
+        "",
+        "---",
+        f"*Generated by Problem Scraper V2 — {now}*",
+    ])
+
+    return "\n".join(lines)
+
+
+def generate_roadmap() -> None:
+    """Execute the full roadmap generation pipeline.
+
+    Loads → filters → ranks → writes roadmap.md.
+    """
+    logger.info("=" * 60)
+    logger.info("Generating feature roadmap from AI analysis")
+    logger.info("=" * 60)
+
+    # Load and filter
+    entries = _load_missing_features()
+
+    if not entries:
+        logger.warning("No 'Missing Features' entries found. Nothing to generate.")
+        return
+
+    # Rank by frequency
+    ranked = _rank_by_frequency(entries)
+
+    # Count total for percentage calculation
+    filepath = os.path.join(PROCESSED_DIR, PROCESSED_FILENAME)
+    with open(filepath, "r", encoding="utf-8") as fh:
+        total_reviews = len(json.load(fh))
+
+    # Generate markdown
+    markdown = _generate_markdown(ranked, entries, total_reviews)
+
+    # Write
+    with open(ROADMAP_OUTPUT, "w", encoding="utf-8") as fh:
+        fh.write(markdown)
+
+    logger.info("Roadmap saved → %s", ROADMAP_OUTPUT)
+    logger.info("Features ranked: %d unique tags from %d complaints.", len(ranked), len(entries))
+    logger.info("=" * 60)
+
+
+if __name__ == "__main__":
+    try:
+        generate_roadmap()
+    except Exception as exc:
+        logger.error("Roadmap generation failed: %s", exc)
+        sys.exit(1)
